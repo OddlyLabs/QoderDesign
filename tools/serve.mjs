@@ -3,7 +3,7 @@ import { createReadStream } from 'node:fs';
 import { realpath, stat } from 'node:fs/promises';
 import { extname, isAbsolute, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { pipeline } from 'node:stream';
+import { pipeline } from 'node:stream/promises';
 
 const root = await realpath(fileURLToPath(new URL('../', import.meta.url)));
 const port = Number(process.argv[2] || 4173);
@@ -33,6 +33,8 @@ const withinRoot = (path) => {
 
 const server = createServer(async (request, response) => {
   const reply = (status, message) => {
+    if (response.destroyed || response.writableEnded) return;
+    if (response.headersSent) { response.destroy(); return; }
     response.writeHead(status, { 'Content-Type': 'text/plain; charset=utf-8' });
     response.end(request.method === 'HEAD' ? undefined : message);
   };
@@ -57,6 +59,7 @@ const server = createServer(async (request, response) => {
     if (!withinRoot(path)) { reply(403, 'Forbidden'); return; }
     const file = await stat(path);
     if (!file.isFile()) { reply(404, 'Not found'); return; }
+    if (response.destroyed || request.destroyed && !request.complete) return;
     response.writeHead(200, {
       'Content-Type': types[extname(path).toLowerCase()] || 'application/octet-stream',
       'Content-Length': file.size,
@@ -64,8 +67,12 @@ const server = createServer(async (request, response) => {
       'X-Content-Type-Options': 'nosniff'
     });
     if (request.method === 'HEAD') { response.end(); return; }
-    pipeline(createReadStream(path), response, () => {});
+    await pipeline(createReadStream(path), response);
   } catch (error) {
+    if (response.headersSent || response.destroyed) {
+      if (!response.destroyed) response.destroy();
+      return;
+    }
     reply(error.code === 'ENOENT' || error.code === 'ENOTDIR' ? 404 : 500, 'Unable to read this file');
   }
 });

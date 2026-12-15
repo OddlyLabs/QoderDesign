@@ -1,0 +1,18 @@
+[package]
+name = "qoder-design-kit"
+version = "1.0.0"
+edition = "2021"
+publish = false
+license = "MIT"
+autoexamples = false
+
+[lib]
+path = "rust/lib.rs"
+
+[features]
+default = []
+icons = []
+
+[[example]]
+name = "preview"
+path = "rust/preview.rs"

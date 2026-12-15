@@ -6,3 +6,12 @@ __pycache__/
 .DS_Store
 Thumbs.db
 *.log
+*.tgz
+
+# Local source archive and generated deliveries
+/qoder-design-kit.zip
+/dist/
+
+# Local official source cache and Cargo output
+/.references/
+/target/

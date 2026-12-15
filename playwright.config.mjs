@@ -8,6 +8,7 @@ export default defineConfig({
   use: {
     baseURL: 'http://127.0.0.1:4180',
     browserName: 'chromium',
+    channel: 'chromium',
     viewport: { width: 1280, height: 900 },
     reducedMotion: 'reduce',
     screenshot: 'only-on-failure',

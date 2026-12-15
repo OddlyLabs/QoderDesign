@@ -22,7 +22,7 @@
     .map((symbol) => symbol.id.slice(4));
 
   const ACCENT_LABELS = {
-    default: '默认',
+    default: '基础',
     forest: '森林',
     bee: '蜜色',
     mint: '薄荷',
@@ -37,6 +37,15 @@
     const wrapper = $('[data-q-theme-accent]');
     if (!wrapper) return;
     const accent = currentAccent();
+    const mode = QTheme.info().mode;
+    const palette = QTheme.list().filter(item => item.mode === mode);
+    $$('.dk-theme-swatch').forEach(swatch => {
+      const parent = swatch.closest('[data-dk-accent], [data-value]');
+      if (!parent) return;
+      const key = parent.dataset.dkAccent || parent.dataset.value;
+      const theme = palette.find(item => item.accent === key);
+      if (theme) swatch.dataset.theme = theme.id;
+    });
     wrapper.dataset.value = accent;
     const label = $('[data-q-select-label]', wrapper);
     if (label) label.textContent = ACCENT_LABELS[accent] || accent;
@@ -195,6 +204,50 @@
     }
   }
 
+  function initPortable() {
+    const data = window.QDesignData;
+    const platform = $('#palette-platform');
+    const role = $('#palette-role');
+    const copy = $('#copy-hex');
+    const code = $('#rust-color');
+    const names = Object.keys(data.themes[data.defaultTheme].colors);
+    const preferred = ['action-fill', 'action-text', 'action-hover', 'action-active', 'shell', 'content', 'text'];
+    for (const key of new Set([...preferred, ...names.sort()])) role.add(new Option(key, key));
+    function current() {
+      const id = data.aliases[QTheme.get()] || QTheme.get();
+      const theme = data.themes[id];
+      const linux = platform.value === 'linux';
+      return {
+        version: data.version, format: data.format, id, label: theme.label, dark: theme.dark,
+        platform: platform.value, chromeBlur: linux ? theme.linux.chromeBlur : 0,
+        colors: { ...theme.colors, ...(linux ? theme.linux.colors : {}) }, shadows: theme.shadows,
+        metrics: { ...data.metrics, contentRadius: linux ? data.metrics.linuxContentRadius : data.metrics.contentRadius },
+        web: data.web[theme.dark ? 'dark' : 'light']
+      };
+    }
+    function render() {
+      const theme = current();
+      const value = theme.colors[role.value];
+      $('[data-portable-label]').textContent = `${theme.id} · R${theme.metrics.contentRadius}`;
+      $('i', copy).style.backgroundColor = value;
+      $('code', copy).textContent = value;
+      copy.setAttribute('aria-label', `复制 RGBA ${value}`);
+      code.textContent = `use qoder_design_kit::{theme, Platform};\nlet ui = theme("${theme.id}").unwrap();\nlet color = ui.color_on(Platform::${platform.value === 'linux' ? 'Linux' : 'Windows'}, "${role.value}").unwrap().rgba();`;
+    }
+    copy.addEventListener('click', () => copyWithFeedback($('code', copy).textContent, {title: '已复制 RGBA', button: copy}));
+    $('#save-theme').addEventListener('click', () => {
+      const theme = current();
+      const a = document.createElement('a');
+      a.download = `${theme.id}-${theme.platform}.json`;
+      a.href = URL.createObjectURL(new Blob([JSON.stringify(theme, null, 2)], { type: 'application/json' }));
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 1500);
+    });
+    for (const field of [platform, role]) field.addEventListener('change', render);
+    document.addEventListener('q:themechange', render);
+    render();
+  }
+
   function initCopy() {
     $$('[data-copy-code]').forEach((btn) => {
       if (btn.dataset.copyReady) return;
@@ -308,7 +361,7 @@
     let frame = null;
     const update = () => {
       frame = null;
-      const marker = window.scrollY + Math.min(window.innerHeight * 0.3, 280);
+      const marker = window.scrollY + Math.min(window.innerHeight * 0.18, 130);
       let current = sections[0].id;
       sections.forEach((entry) => {
         if (entry.el.getBoundingClientRect().top + window.scrollY <= marker) current = entry.id;
@@ -509,7 +562,7 @@
           <ul>
             <li>主题由 <code>data-theme</code> 驱动，可实时切换 9 套配色；</li>
             <li>菜单、弹窗、Select、Tabs、Switch 与 Toast 均为无依赖实现；</li>
-            <li>所有界面值都来自 Qoder CN 0.4.8 的编译产物。</li>
+            <li>主题与关键布局来自 Qoder 0.6.9 的渲染层。</li>
           </ul>
         </div>
         <div class="q-assistant-actions">
@@ -716,6 +769,7 @@
   <!-- Place this file in the design kit root, or adjust the assets/ paths. -->
   <link rel="stylesheet" href="assets/css/tokens.css">
   <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/patterns.css">
   <style>
     body { margin: 0; background: var(--q-bg-layout); color: var(--q-text); font-family: var(--q-font-ui); }
     main { max-width: 880px; margin: 0 auto; padding: 24px; }
@@ -724,7 +778,7 @@
     .example > * { min-width: 0; }
   </style>
 </head>
-<body>
+<body class="q-ui">
   <main>
     <h1>${escape(title)}</h1>
     <div class="example" data-q-tab-group>
@@ -733,6 +787,7 @@ ${markup.split('\n').map((line) => `      ${line}`).join('\n')}
   </main>
   <script src="assets/js/qoder-icons.js"></script>
   <script src="assets/js/qoder-ui.js"></script>
+  <script src="assets/js/patterns.js"></script>
   <script>
     document.addEventListener('DOMContentLoaded', () => QTheme.set('${theme}', { persist: false, animate: false }));
   </script>
@@ -808,7 +863,7 @@ ${markup.split('\n').map((line) => `      ${line}`).join('\n')}
       if (!code || !toggle) return;
       const card = wrap.closest('.dk-code-card');
       const title = $('.dk-code-card__title', card)?.textContent?.trim() || '示例代码';
-      toggle.setAttribute('aria-label', `展开示例：${title}`);
+      toggle.setAttribute('aria-label', `展开代码 · ${title}`);
       const syncOverflow = () => {
         const overflows = code.scrollHeight > code.clientHeight + 1;
         wrap.classList.toggle('has-overflow', overflows);
@@ -894,10 +949,66 @@ ${markup.split('\n').map((line) => `      ${line}`).join('\n')}
     observer.observe(demo);
   }
 
+  function initSurfaces() {
+    const first = $('[data-surface-frame]');
+    if (!first) return;
+    const choices = $$('[data-surface]');
+    const link = $('[data-surface-open]');
+    const frames = new Map();
+    const targetOrigin = location.protocol === 'file:' ? '*' : location.origin;
+    let active = choices[0];
+
+    // Keep each visited example mounted, including its unsent drafts and scroll position.
+    function syncTheme() {
+      const url = new URL(active.dataset.surface, location.href);
+      url.searchParams.set('theme', QTheme.get());
+      link.href = url.href;
+      frames.get(active)?.contentWindow?.postMessage({ type: 'qdk:theme', theme: QTheme.get() }, targetOrigin);
+    }
+    function show(choice) {
+      active = choice;
+      choices.forEach(button => button.setAttribute('aria-pressed', String(button === active)));
+      if (!frames.has(active)) {
+        const frame = frames.size ? document.createElement('iframe') : first;
+        frame.title = active.textContent.trim() + '预览';
+        frame.name = 'qdk-preview-' + choices.indexOf(active);
+        frame.addEventListener('load', () => { if (active === choice) syncTheme(); });
+        const url = new URL(choice.dataset.surface, location.href);
+        url.searchParams.set('theme', QTheme.get());
+        frame.src = url.href;
+        frames.set(choice, frame);
+        if (frame !== first) first.parentElement.append(frame);
+      }
+      for (const [button, frame] of frames) {
+        frame.hidden = button !== active;
+        frame.toggleAttribute('data-surface-frame', !frame.hidden);
+      }
+      syncTheme();
+    }
+    choices.forEach(choice => choice.addEventListener('click', () => show(choice)));
+    document.addEventListener('q:themechange', syncTheme);
+    window.addEventListener('message', event => {
+      if (event.source !== frames.get(active)?.contentWindow || event.origin !== window.origin) return;
+      const data = event.data;
+      if (data?.type === 'qdk:theme-selected' && data.theme !== QTheme.get() && QTheme.list().some(t => t.id === data.theme)) {
+        QTheme.set(data.theme);
+      }
+    });
+    syncTheme();
+    const observer = new IntersectionObserver(entries => {
+      if (!entries.some(entry => entry.isIntersecting)) return;
+      observer.disconnect();
+      if (!frames.size) show(active);
+    }, { rootMargin: '420px' });
+    observer.observe(first);
+  }
+
   function init() {
     syncThemePicker();
     syncThemeCards();
+    initSurfaces();
     initCopy();
+    initPortable();
     initIconInspector();
     initCodeExpand();
     initMotionDemo();

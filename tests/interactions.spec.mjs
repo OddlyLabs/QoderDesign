@@ -213,8 +213,8 @@ test('a select near the bottom of a mobile viewport stays within the viewport', 
 });
 
 test('command palette does not execute while confirming an IME composition', async ({ page }) => {
-  await page.goto('/');
-  await page.locator('.dk-search-trigger').click();
+  await page.goto('/catalog.html');
+  await page.locator('.dk-search-trigger').first().click();
   const input = page.locator('[data-q-command-input]');
   await input.fill('开关');
   await input.dispatchEvent('keydown', { key: 'Enter', isComposing: true });
@@ -225,14 +225,14 @@ test('command palette does not execute while confirming an IME composition', asy
 });
 
 test('command search normalizes full-width input and matches multiple words', async ({ page }) => {
-  await page.goto('/');
-  await page.locator('.dk-search-trigger').click();
+  await page.goto('/catalog.html');
+  await page.locator('.dk-search-trigger').first().click();
   await page.locator('[data-q-command-input]').fill('ＳＷＩＴＣＨ 开关');
   await expect(page.locator('#command-palette [data-command="navigate:#component-switch"]')).toBeVisible();
 });
 
 test('chart treats dynamic labels and values as text', async ({ page }) => {
-  await page.goto('/');
+  await page.goto('/catalog.html');
   const point = page.locator('.q-chart__point').first();
   await point.evaluate(node => {
     node.dataset.label = '<em data-untrusted>日期</em>';
@@ -278,4 +278,39 @@ test('a native modal blocks background scrolling until closed', async ({ page })
   expect(await page.evaluate(() => getComputedStyle(document.documentElement).overflowY)).toBe('hidden');
   await page.keyboard.press('Escape');
   expect(await page.evaluate(() => getComputedStyle(document.documentElement).overflowY)).not.toBe('hidden');
+});
+
+test('a dynamic composer can stop, reinitialize and submit without duplicate events', async ({ page }) => {
+  await mount(page, '<div id="editor"></div>');
+  await page.evaluate(() => {
+    const host = document.getElementById('editor');
+    host.innerHTML = `<div data-chat-composer><textarea data-q-composer-input aria-label="草稿"></textarea>
+      <button type="button" data-q-composer-send>发送</button></div>`;
+    const composer = host.firstElementChild;
+    QComposer.setRunning(composer, true);
+    QComposer.setRunning(composer, false);
+  });
+  const composer = page.locator('[data-chat-composer]');
+  const input = composer.locator('textarea');
+  const send = composer.locator('button');
+  await expect(send).toBeDisabled();
+  await composer.evaluate(el => {
+    QComposer.init(el);
+    QComposer.init(document);
+    window.submissions = [];
+    el.addEventListener('q:composer-submit', event => {
+      window.submissions.push(event.detail.value);
+      event.preventDefault();
+    });
+    el.addEventListener('q:composer-stop', () => QComposer.setRunning(el, false));
+    QComposer.setRunning(el, true);
+  });
+  await expect(send).toHaveAccessibleName('停止生成');
+  await send.click();
+  await expect(send).toBeDisabled();
+  await input.fill('一段文字');
+  await input.press('Shift+Enter');
+  await input.press('Enter');
+  await expect(input).toHaveValue('一段文字\n');
+  expect(await page.evaluate(() => window.submissions)).toEqual(['一段文字']);
 });

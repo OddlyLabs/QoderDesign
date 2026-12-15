@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "name": "Qoder Design Kit",
+    "source": "Qoder 0.6.9 · Linux renderer",
+    "version": "0.6.9",
+    "defaultTheme": "forest-light",
+    "aliases": {
+      "dark": "forest-dark"
+    },
+    "evidence": "source-evidence/linux.json"
+  },
+  "base": "tokens.json",
+  "layout": {
+    "titlebarHeight": 40,
+    "sidebarWidth": 280,
+    "sidebarMinWidth": 232,
+    "sidebarMaxWidth": 420,
+    "dockWidth": 36,
+    "dockMaxWidth": 48,
+    "dockClearance": 42,
+    "contentRadius": 8,
+    "chatWidth": 768,
+    "chatWidthWide": 968,
+    "composerMinHeight": 120,
+    "composerRadius": 20,
+    "activityHeight": 186,
+    "activityWidth": 768,
+    "greetingWidth": 174,
+    "greetingHeight": 100,
+    "minWindow": [
+      720,
+      540
+    ],
+    "defaultWindow": [
+      1320,
+      800
+    ]
+  },
+  "overrides": {
+    "forest-light": {
+      "shell": "#ffffff80",
+      "window": "transparent",
+      "chrome-blur": "24px",
+      "glass-blur-strong": "blur(40px) saturate(150%)",
+      "glass-gradient": "linear-gradient(180deg, color-mix(in srgb, #fff 84%, transparent) 0%, color-mix(in srgb, #f9f9f9 78%, transparent) 100%)",
+      "glass-blur": "blur(20px) saturate(110%)"
+    },
+    "forest-dark": {
+      "chrome-blur": "24px",
+      "glass-blur-strong": "blur(40px) saturate(150%)",
+      "glass-gradient": "linear-gradient(180deg, color-mix(in srgb, #222523 84%, transparent) 0%, color-mix(in srgb, #252825 78%, transparent) 100%)",
+      "glass-blur": "blur(20px) saturate(110%)"
+    },
+    "mint-light": {
+      "shell": "#c9e8dd8a",
+      "window": "transparent",
+      "chrome-blur": "24px",
+      "glass-blur-strong": "blur(40px) saturate(150%)",
+      "glass-gradient": "linear-gradient(180deg, color-mix(in srgb, #fff 84%, transparent) 0%, color-mix(in srgb, #f9f9f9 78%, transparent) 100%)",
+      "glass-blur": "blur(20px) saturate(110%)"
+    },
+    "mint-dark": {
+      "chrome-blur": "0px",
+      "glass-blur-strong": "blur(40px) saturate(150%)",
+      "glass-gradient": "linear-gradient(180deg, color-mix(in srgb, #0a0f0d 84%, transparent) 0%, color-mix(in srgb, #1a2420 78%, transparent) 100%)",
+      "glass-blur": "blur(20px) saturate(110%)"
+    },
+    "bee-light": {
+      "chrome-blur": "24px",
+      "glass-blur-strong": "blur(40px) saturate(150%)",
+      "glass-gradient": "linear-gradient(180deg, color-mix(in srgb, #fff 84%, transparent) 0%, color-mix(in srgb, #f9f9f9 78%, transparent) 100%)",
+      "glass-blur": "blur(20px) saturate(110%)"
+    },
+    "bee-dark": {
+      "chrome-blur": "0px",
+      "glass-blur-strong": "blur(40px) saturate(150%)",
+      "glass-gradient": "linear-gradient(180deg, color-mix(in srgb, #0f100d 84%, transparent) 0%, color-mix(in srgb, #20221d 78%, transparent) 100%)",
+      "glass-blur": "blur(20px) saturate(110%)"
+    },
+    "light-parchment": {
+      "chrome-blur": "24px",
+      "glass-blur-strong": "blur(40px) saturate(150%)",
+      "glass-gradient": "linear-gradient(180deg, color-mix(in srgb, #fff 84%, transparent) 0%, color-mix(in srgb, #f6f5f3 78%, transparent) 100%)",
+      "glass-blur": "blur(20px) saturate(110%)"
+    },
+    "parchment-dark": {
+      "chrome-blur": "0px",
+      "glass-blur-strong": "blur(40px) saturate(150%)",
+      "glass-gradient": "linear-gradient(180deg, color-mix(in srgb, #12100e 84%, transparent) 0%, color-mix(in srgb, #26221d 78%, transparent) 100%)",
+      "glass-blur": "blur(20px) saturate(110%)"
+    },
+    "light": {
+      "chrome-blur": "0px",
+      "glass-blur-strong": "blur(40px) saturate(150%)",
+      "glass-gradient": "linear-gradient(180deg, color-mix(in srgb, #fff 84%, transparent) 0%, color-mix(in srgb, #f9f9f9 78%, transparent) 100%)",
+      "glass-blur": "blur(20px) saturate(110%)"
+    }
+  }
+}

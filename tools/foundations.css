@@ -1,0 +1,150 @@
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/inter-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../fonts/inter-500.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../fonts/inter-600.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Instrument Sans";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/instrument-sans-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Instrument Sans";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../fonts/instrument-sans-500.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Crimson Pro";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/crimson-pro-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Crimson Pro";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../fonts/crimson-pro-600.woff2") format("woff2");
+}
+
+/* Portable typography, space, control and elevation scales. */
+
+:root {
+  --q-font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  --q-text-micro: 10px;   --q-leading-micro: 14px;
+  --q-text-caption: 11px; --q-leading-caption: 16px;
+  --q-text-small: 12px;   --q-leading-small: 16px;
+  --q-text-label: 13px;   --q-leading-label: 16px;
+  --q-text-ui: 13px;      --q-leading-ui: 20px;
+  --q-text-body: 14px;    --q-leading-body: 24px;
+  --q-text-base: 16px;    --q-leading-base: 24px;
+  --q-text-lg: 18px;      --q-leading-lg: 26px;
+  --q-text-xl: 20px;      --q-leading-xl: 28px;
+  --q-text-2xl: 24px;     --q-leading-2xl: 32px;
+  --q-text-display: 28px; --q-leading-display: 36px;
+
+  --q-weight-regular: 400;
+  --q-weight-medium: 500;
+  --q-weight-semibold: 600;
+  --q-weight-bold: 700;
+
+  --q-tracking-tight: -0.025em;
+  --q-tracking-normal: 0;
+  --q-tracking-wide: 0.025em;
+  --q-tracking-widest: 0.1em;
+
+  --q-font-feature-numeric: "tnum" 1, "lnum" 1;
+
+  /* Spacing — 4px base; source: --spacing: .25rem */
+  --q-space-0: 0;
+  --q-space-0-5: 2px;
+  --q-space-1: 4px;
+  --q-space-1-5: 6px;
+  --q-space-2: 8px;
+  --q-space-2-5: 10px;
+  --q-space-3: 12px;
+  --q-space-3-5: 14px;
+  --q-space-4: 16px;
+  --q-space-5: 20px;
+  --q-space-6: 24px;
+  --q-space-7: 28px;
+  --q-space-8: 32px;
+  --q-space-10: 40px;
+  --q-space-12: 48px;
+  --q-space-16: 64px;
+
+  /* Radii — source: Tailwind v4 + Qoder squircle */
+  --q-radius-xs: 2px;
+  --q-radius-sm: 4px;
+  --q-radius-md: 6px;
+  --q-radius-lg: 8px;
+  --q-radius-xl: 12px;
+  --q-radius-2xl: 16px;
+  --q-radius-20: 20px;
+  --q-radius-28: 28px;
+  --q-radius-full: 9999px;
+  --q-corner-shape: squircle;
+
+  /* Elevation */
+  --q-shadow-sm: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  --q-shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --q-shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --q-shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  --q-overlay-backdrop: blur(16px);
+
+  /* Motion */
+  --q-ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --q-ease-emphasized: cubic-bezier(0.16, 1, 0.3, 1);
+  --q-ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --q-duration-micro: 120ms;
+  --q-duration-fast: 150ms;
+  --q-duration-base: 200ms;
+  --q-duration-layout: 220ms;
+  --q-duration-drawer: 320ms;
+
+  /* Switch — shared renderer's switchSizeClassNames and attraction CSS.
+     Full circles use round corners, independently of the squircle token. */
+  --q-switch-width: 32px;
+  --q-switch-height: 20px;
+  --q-switch-thumb-size: 16px;
+  --q-switch-hover-width: 18px;
+  --q-switch-attract-width: 24px;
+  --q-switch-sm-width: 28px;
+  --q-switch-sm-height: 16px;
+  --q-switch-sm-thumb-size: 12px;
+  --q-switch-sm-hover-width: 14px;
+  --q-switch-sm-attract-width: 20px;
+  --q-switch-off-x: 1px;
+  --q-switch-on-x: 13px;
+  --q-checkbox-ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Layers */
+  --q-z-base: 0;
+  --q-z-sticky: 20;
+  --q-z-dropdown: 50;
+  --q-z-overlay: 100;
+  --q-z-modal: 200;
+  --q-z-toast: 1000;
+  --q-z-tooltip: 1100;
+}

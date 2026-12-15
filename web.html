@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <base target="_top">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="基于 Qoder 中文官网公开样式的离线演示。">
+  <title>官网风格 · Qoder Design Kit</title>
+  <link rel="icon" href="assets/brand/qoder-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/workbench.css">
+  <link rel="stylesheet" href="assets/css/web.css">
+  <link rel="stylesheet" href="assets/css/preview.css">
+  <script defer src="assets/js/qoder-icons.js"></script>
+  <script defer src="assets/web-demo/activity.js"></script>
+  <script defer src="assets/js/workbench.js"></script>
+  <script defer src="assets/js/preview.js"></script>
+  <script defer src="assets/js/qoder-ui.js"></script>
+</head>
+<body class="q-ui qw-page">
+  <header class="qw-nav">
+    <a class="qw-brand" href="web.html" aria-label="Qoder 设计预览">
+      <img class="qw-logo-light" src="assets/web-demo/logo-light.png" width="114" height="32" alt="Qoder">
+      <img class="qw-logo-dark" src="assets/web-demo/logo-dark.png" width="114" height="32" alt="Qoder">
+    </a>
+    <nav class="qw-nav-links" aria-label="设计套件">
+      <a href="index.html">工作台</a><a href="catalog.html#foundations">设计语言</a><a href="catalog.html#components">组件</a>
+      <a href="catalog.html#icons">图标</a><a href="catalog.html#surfaces">页面示例</a><a href="INTEGRATION.md">接入指南</a>
+    </nav>
+    <div class="qw-nav-actions">
+      <button class="qw-theme" type="button" data-qw-theme data-q-theme-toggle aria-label="切换主题"><svg class="q-icon" aria-hidden="true"><use href="#q-i-moon"></use></svg></button>
+      <a class="qw-button qw-button--outline qw-nav-guide" href="examples/workbench.html">接入示例</a>
+      <a class="qw-button qw-button--outline" href="catalog.html">设计套件</a>
+    </div>
+  </header>
+  <main>
+    <section class="qw-hero" aria-labelledby="qw-title">
+      <a class="qw-metric" href="SOURCE-MAPPING.md">Qoder 0.6.9 <span>·</span> 设计同步记录 <svg class="q-icon" aria-hidden="true"><use href="#q-i-chevron-right"></use></svg></a>
+      <h1 id="qw-title">全新 Qoder<br>你的智能体工作台</h1>
+      <p>Qoder 全新形态，以编程智能体为核心引擎<br>从想法到实现，轻松搞定</p>
+      <div class="qw-hero-actions">
+        <a class="qw-button qw-button--dark" href="index.html"><svg class="q-icon" aria-hidden="true"><use href="#q-i-layout-dashboard"></use></svg>打开工作台</a>
+        <a class="qw-button qw-button--outline" href="catalog.html#components">浏览组件 <svg class="q-icon" aria-hidden="true"><use href="#q-i-arrow-right"></use></svg></a>
+      </div>
+    </section>
+    <section class="qw-stage" aria-label="Qoder 工作台交互预览">
+      <div class="qw-stage-art" aria-hidden="true"></div>
+      <div class="qw-frame"><div class="qwb qw-product" data-q-workbench></div></div>
+    </section>
+  </main>
+</body>
+</html>

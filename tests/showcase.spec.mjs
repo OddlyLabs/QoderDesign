@@ -23,7 +23,7 @@ for (const theme of ['light', 'forest-dark']) {
     test(`showcase and starter fit ${width}px in ${theme}`, async ({ page }) => {
       const errors = collectErrors(page);
       await page.setViewportSize({ width, height: 900 });
-      for (const path of ['/', '/examples/starter.html']) {
+      for (const path of ['/', '/catalog.html', '/examples/starter.html']) {
         await page.goto(`${path}?theme=${theme}`);
         await page.evaluate(() => document.fonts.ready);
         await expect(page.locator('html')).toHaveAttribute('data-theme', theme);
@@ -36,7 +36,7 @@ for (const theme of ['light', 'forest-dark']) {
 
 test('all nine theme cards and the header selector stay synchronized', async ({ page }) => {
   test.setTimeout(60000);
-  await page.goto('/');
+  await page.goto('/catalog.html');
   const errors = collectErrors(page);
   const themes = await page.locator('[data-theme-card]').evaluateAll(cards => cards.map(card => card.dataset.themeCard));
   expect(themes).toHaveLength(9);
@@ -56,7 +56,7 @@ test('all nine theme cards and the header selector stay synchronized', async ({ 
 
 test('mobile navigation hands focus to search and closes with Escape', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
-  await page.goto('/');
+  await page.goto('/catalog.html');
   const trigger = page.locator('[data-dk-menu-open]');
   await trigger.click();
   await expect(page.locator('#dk-nav-sheet')).toBeVisible();
@@ -77,7 +77,7 @@ test('mobile navigation hands focus to search and closes with Escape', async ({ 
 });
 
 test('component and icon filters survive reload and recover from empty results', async ({ page }) => {
-  await page.goto('/');
+  await page.goto('/catalog.html');
   const search = page.locator('[data-dk-component-search]');
   await search.fill('开关');
   await expect(page.locator('.dk-comp:visible')).toHaveCount(1);
@@ -87,7 +87,7 @@ test('component and icon filters survive reload and recover from empty results',
   await search.fill('zz-no-component');
   await expect(page.locator('[data-dk-component-empty]')).toBeVisible();
   await page.locator('[data-dk-show-all]').click();
-  await expect(page.locator('.dk-comp:visible')).toHaveCount(23);
+  await expect(page.locator('.dk-comp:visible')).toHaveCount(28);
   const icons = page.locator('[data-dk-icon-search]');
   await icons.fill('文件夹');
   expect(await page.locator('[data-icon-name]:visible').count()).toBeGreaterThan(0);
@@ -95,11 +95,11 @@ test('component and icon filters survive reload and recover from empty results',
   await expect(icons).toHaveValue('文件夹');
 });
 
-test('all 22 exported component pages load their references and stay interactive', async ({ page, context }) => {
-  test.setTimeout(60000);
-  await page.goto('/?theme=forest-dark');
+test('all 27 exported component pages load their references and stay interactive', async ({ page, context }) => {
+  test.setTimeout(180000);
+  await page.goto('/catalog.html?theme=forest-dark');
   const cards = await page.locator('.dk-comp:has([data-dk-code-open])').evaluateAll(cards => cards.map(card => card.id));
-  expect(cards).toHaveLength(22);
+  expect(cards).toHaveLength(27);
   const example = await context.newPage();
   const errors = collectErrors(example);
   let source = '';
@@ -110,7 +110,7 @@ test('all 22 exported component pages load their references and stay interactive
       await page.locator('#code-page-tab').click();
       source = await page.locator('[data-code-dialog-page]').textContent();
       await page.keyboard.press('Escape');
-      await example.goto('/__export.html');
+      await example.goto('/__export.html', { waitUntil: 'domcontentloaded', timeout: 10000 });
       await expect(example.locator('html')).toHaveAttribute('data-theme', 'forest-dark');
       const invalid = await example.evaluate(() => {
         const ids = [...document.querySelectorAll('[id]')].map(node => node.id);
@@ -126,6 +126,15 @@ test('all 22 exported component pages load their references and stay interactive
         return { duplicates, missing };
       });
       expect(invalid, id).toEqual({ duplicates: [], missing: [] });
+      if (id === 'component-table') {
+        await expect(example.locator('tbody tr:visible')).toHaveCount(3);
+        await example.locator('[data-q-next]').click();
+        await expect(example.locator('[data-q-count]')).toHaveText('4–6 / 6');
+      }
+      if (id === 'component-split') {
+        await example.locator('[role=separator]').press('Home');
+        await expect(example.locator('[role=separator]')).toHaveAttribute('aria-valuenow','72');
+      }
       if (id === 'component-menus') {
         await example.locator('.q-select__trigger').press('Enter');
         await example.keyboard.press('End');
@@ -165,14 +174,12 @@ test('starter preferences still persist with native form controls', async ({ pag
   await expect(page.locator('[data-q-slider-value]')).toHaveText('120%');
 });
 
-test('open select and command palette have no structural accessibility violations', async ({ page }) => {
-  await page.goto('/');
+test('open select and command palette have no WCAG A/AA violations detected by axe', async ({ page }) => {
+  await page.goto('/catalog.html');
   await page.addScriptTag({ path: require.resolve('axe-core/axe.min.js') });
   const audit = async () => page.evaluate(async () => {
     const results = await window.axe.run(document, {
-      runOnly: { type: 'tag', values: ['wcag2a', 'wcag2aa'] },
-      // The extracted source palette has known contrast limitations, tracked separately.
-      rules: { 'color-contrast': { enabled: false } }
+      runOnly: { type: 'tag', values: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'] }
     });
     return results.violations.map(({ id, nodes }) => ({ id, targets: nodes.map(node => node.target) }));
   });
@@ -185,7 +192,7 @@ test('open select and command palette have no structural accessibility violation
 
 test('direct file preview keeps local assets and interactions working', async ({ page }) => {
   const errors = collectErrors(page);
-  await page.goto(pathToFileURL(resolve(root, 'index.html')).href);
+  await page.goto(pathToFileURL(resolve(root, 'catalog.html')).href);
   await page.locator('.dk-search-trigger').click();
   await page.locator('[data-q-command-input]').fill('开关');
   await page.keyboard.press('Enter');

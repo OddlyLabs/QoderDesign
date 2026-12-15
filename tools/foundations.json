@@ -1,0 +1,202 @@
+{
+  "typography": {
+    "families": {
+      "ui": "var(--q-font-ui)",
+      "brand": "var(--q-font-brand)",
+      "serif": "var(--q-font-serif)",
+      "mono": "var(--q-font-mono)"
+    },
+    "sizes": {
+      "micro": 10,
+      "caption": 11,
+      "small": 12,
+      "label": 13,
+      "body": 14,
+      "base": 16,
+      "lg": 18,
+      "xl": 20,
+      "2xl": 24,
+      "display": 28
+    },
+    "weights": {
+      "regular": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 700
+    }
+  },
+  "spacing": {
+    "base": 4,
+    "scale": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      20,
+      24,
+      28,
+      32,
+      40,
+      48,
+      64
+    ]
+  },
+  "radii": {
+    "xs": 2,
+    "sm": 4,
+    "md": 6,
+    "lg": 8,
+    "xl": 12,
+    "2xl": 16,
+    "composer": 20,
+    "feature": 28,
+    "full": 9999,
+    "cornerShape": "squircle"
+  },
+  "motion": {
+    "durations": {
+      "micro": 120,
+      "fast": 150,
+      "base": 200,
+      "layout": 220,
+      "drawer": 320
+    },
+    "easings": {
+      "out": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+      "emphasized": "cubic-bezier(0.16, 1, 0.3, 1)",
+      "standard": "cubic-bezier(0.4, 0, 0.2, 1)"
+    }
+  },
+  "components": {
+    "switch": {
+      "element": "button",
+      "type": "button",
+      "role": "switch",
+      "stateAttribute": "aria-checked",
+      "cornerShape": "round",
+      "borderWidth": 1,
+      "structure": [
+        "button.q-switch",
+        "span[data-switch-thumb]",
+        "span[data-switch-visual]"
+      ],
+      "sizes": {
+        "md": {
+          "trackWidth": 32,
+          "trackHeight": 20,
+          "thumbSize": 16,
+          "hoverWidth": 18,
+          "attractWidth": 24,
+          "checkedTranslateX": 13,
+          "uncheckedTranslateX": 1
+        },
+        "sm": {
+          "trackWidth": 28,
+          "trackHeight": 16,
+          "thumbSize": 12,
+          "hoverWidth": 14,
+          "attractWidth": 20,
+          "checkedTranslateX": 13,
+          "uncheckedTranslateX": 1
+        }
+      },
+      "motion": {
+        "trackDurationMs": 120,
+        "trackEasing": "ease-out",
+        "translateDurationMs": 150,
+        "translateEasing": "cubic-bezier(0.4,0,0.2,1)",
+        "visualDurationMs": 200,
+        "hoverDurationMs": 150,
+        "clickDurationMs": 150,
+        "clickTranslateDelayMs": 60,
+        "clickTranslateDurationMs": 90,
+        "widthKeyframes": [
+          {
+            "at": "0%",
+            "width": "hoverWidth",
+            "easing": "cubic-bezier(.2,.8,.2,1)"
+          },
+          {
+            "at": "33.333%",
+            "width": "attractWidth",
+            "easing": "linear"
+          },
+          {
+            "at": "40%",
+            "width": "attractWidth",
+            "easing": "cubic-bezier(.4,0,.2,1)"
+          },
+          {
+            "at": "100%",
+            "width": "thumbSize"
+          }
+        ],
+        "hoverMedia": "(hover: hover) and (pointer: fine)",
+        "disabledOpacity": 0.5,
+        "reducedMotion": "no animation or transition",
+        "pointerClick": "event.detail > 0 sets on/off attraction; pointerenter resets motion",
+        "keyboardClick": "event.detail == 0 toggles state without attraction"
+      },
+      "tokens": {
+        "on": "primary",
+        "off": "switch-off-bg",
+        "offBorder": "switch-off-border",
+        "visual": "text-on-primary",
+        "shadow": "shadow-color-4",
+        "focusBorder": "primary-border"
+      }
+    },
+    "checkbox": {
+      "sizes": {
+        "md": {
+          "size": 16,
+          "radius": 4,
+          "indicatorSize": 10
+        },
+        "lg": {
+          "size": 20,
+          "radius": 6,
+          "indicatorSize": 12
+        }
+      },
+      "easing": "cubic-bezier(0.22,1,0.36,1)",
+      "checkDurationMs": 200,
+      "uncheckDurationMs": 100,
+      "disabledUncheckedBackground": "fill-secondary",
+      "disabledCheckedOpacity": 0.5
+    },
+    "radio": {
+      "size": 16,
+      "indicatorSize": 8,
+      "border": "border",
+      "checkedBackground": "text",
+      "indicatorBackground": "bg-base"
+    },
+    "slider": {
+      "orientation": "horizontal",
+      "thumbs": 1,
+      "sizes": {
+        "md": {
+          "trackHeight": 8,
+          "thumbSize": 20,
+          "thumbBorder": 2
+        },
+        "sm": {
+          "trackHeight": 4,
+          "thumbSize": 12,
+          "thumbBorder": 1
+        }
+      },
+      "rangeBackground": "primary",
+      "trackBackground": "fill-secondary",
+      "thumbBackground": "bg-base",
+      "thumbCenterFormula": "thumbSize/2 + (trackWidth - thumbSize) * (value - min)/(max - min)",
+      "event": "q:slider (user input only)"
+    }
+  }
+}

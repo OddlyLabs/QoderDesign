@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-15",
+  "page": "https://qoder.com/download",
+  "url": "https://download.qoder.com/qoder-app/releases/latest/Qoder-linux-amd64.deb",
+  "lastModified": "2026-12-12T00:44:43Z",
+  "version": "1:0.6.9",
+  "architecture": "amd64",
+  "size": 334150532,
+  "sha256": "1be6c7836f037594a91a6991dd79b77302be24c77f68025be24e26bd744b1a93",
+  "asarSha256": "99bed11b5c704ec9d8c664a27ff8fac7c7575bcb7913e9a61097fa724f904770"
+}

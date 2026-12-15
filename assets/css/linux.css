@@ -1,0 +1,73 @@
+/* Generated from Qoder 0.6.9 · Linux renderer. Load after tokens.css. */
+:root[data-platform="linux"] { --q-content-radius: 8px; }
+:root[data-platform="linux"][data-native-window-corner-profile="large"] { --q-content-radius: 16px; }
+:root[data-platform="linux"]:is([data-theme="forest-light"], [data-q-theme="forest-light"], :not([data-theme],[data-q-theme])) {
+  --q-shell: #ffffff80;
+  --q-window: transparent;
+  --q-chrome-blur: 24px;
+  --q-glass-blur-strong: blur(40px) saturate(150%);
+  --q-glass-gradient: linear-gradient(180deg, color-mix(in srgb, #fff 84%, transparent) 0%, color-mix(in srgb, #f9f9f9 78%, transparent) 100%);
+  --q-glass-blur: blur(20px) saturate(110%);
+}
+
+:root[data-platform="linux"]:is([data-theme="forest-dark"], [data-q-theme="forest-dark"], [data-theme="dark"], [data-q-theme="dark"]) {
+  --q-chrome-blur: 24px;
+  --q-glass-blur-strong: blur(40px) saturate(150%);
+  --q-glass-gradient: linear-gradient(180deg, color-mix(in srgb, #222523 84%, transparent) 0%, color-mix(in srgb, #252825 78%, transparent) 100%);
+  --q-glass-blur: blur(20px) saturate(110%);
+}
+
+:root[data-platform="linux"]:is([data-theme="mint-light"], [data-q-theme="mint-light"]) {
+  --q-shell: #c9e8dd8a;
+  --q-window: transparent;
+  --q-chrome-blur: 24px;
+  --q-glass-blur-strong: blur(40px) saturate(150%);
+  --q-glass-gradient: linear-gradient(180deg, color-mix(in srgb, #fff 84%, transparent) 0%, color-mix(in srgb, #f9f9f9 78%, transparent) 100%);
+  --q-glass-blur: blur(20px) saturate(110%);
+}
+
+:root[data-platform="linux"]:is([data-theme="mint-dark"], [data-q-theme="mint-dark"]) {
+  --q-chrome-blur: 0px;
+  --q-glass-blur-strong: blur(40px) saturate(150%);
+  --q-glass-gradient: linear-gradient(180deg, color-mix(in srgb, #0a0f0d 84%, transparent) 0%, color-mix(in srgb, #1a2420 78%, transparent) 100%);
+  --q-glass-blur: blur(20px) saturate(110%);
+}
+
+:root[data-platform="linux"]:is([data-theme="bee-light"], [data-q-theme="bee-light"]) {
+  --q-chrome-blur: 24px;
+  --q-glass-blur-strong: blur(40px) saturate(150%);
+  --q-glass-gradient: linear-gradient(180deg, color-mix(in srgb, #fff 84%, transparent) 0%, color-mix(in srgb, #f9f9f9 78%, transparent) 100%);
+  --q-glass-blur: blur(20px) saturate(110%);
+}
+
+:root[data-platform="linux"]:is([data-theme="bee-dark"], [data-q-theme="bee-dark"]) {
+  --q-chrome-blur: 0px;
+  --q-glass-blur-strong: blur(40px) saturate(150%);
+  --q-glass-gradient: linear-gradient(180deg, color-mix(in srgb, #0f100d 84%, transparent) 0%, color-mix(in srgb, #20221d 78%, transparent) 100%);
+  --q-glass-blur: blur(20px) saturate(110%);
+}
+
+:root[data-platform="linux"]:is([data-theme="light-parchment"], [data-q-theme="light-parchment"]) {
+  --q-chrome-blur: 24px;
+  --q-glass-blur-strong: blur(40px) saturate(150%);
+  --q-glass-gradient: linear-gradient(180deg, color-mix(in srgb, #fff 84%, transparent) 0%, color-mix(in srgb, #f6f5f3 78%, transparent) 100%);
+  --q-glass-blur: blur(20px) saturate(110%);
+}
+
+:root[data-platform="linux"]:is([data-theme="parchment-dark"], [data-q-theme="parchment-dark"]) {
+  --q-chrome-blur: 0px;
+  --q-glass-blur-strong: blur(40px) saturate(150%);
+  --q-glass-gradient: linear-gradient(180deg, color-mix(in srgb, #12100e 84%, transparent) 0%, color-mix(in srgb, #26221d 78%, transparent) 100%);
+  --q-glass-blur: blur(20px) saturate(110%);
+}
+
+:root[data-platform="linux"]:is([data-theme="light"], [data-q-theme="light"]) {
+  --q-chrome-blur: 0px;
+  --q-glass-blur-strong: blur(40px) saturate(150%);
+  --q-glass-gradient: linear-gradient(180deg, color-mix(in srgb, #fff 84%, transparent) 0%, color-mix(in srgb, #f9f9f9 78%, transparent) 100%);
+  --q-glass-blur: blur(20px) saturate(110%);
+}
+:root[data-platform="linux"][data-visual-effects="off"] {
+  --q-glass-blur: none; --q-glass-blur-strong: none; --q-chrome-blur: 0px;
+  --q-glass-gradient: var(--q-bg-container);
+}

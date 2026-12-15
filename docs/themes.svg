@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1092 704" width="1092" height="704" font-family="system-ui,sans-serif"><rect width="100%" height="100%" fill="#eceeea"/><text x="36" y="53" font-size="23" font-weight="600" fill="#202821">Qoder Design Kit</text><text x="1056" y="52" text-anchor="end" fill="#4b6254" font-size="14">Rust  /  1.0.0  ·  sRGB</text>
+<g transform="translate(36 84)"><rect width="328" height="180" rx="16" fill="#ffffffff"/><text x="20" y="36" fill="#141414ff" font-size="17" font-weight="500">森林亮色</text><text x="307" y="36" text-anchor="end" fill="#636261ff" font-size="12">forest-light</text>
+<rect x="20" y="58" width="36" height="42" rx="6" fill="#4b6f5aff"/>
+<rect x="62" y="58" width="36" height="42" rx="6" fill="#579b6eff"/>
+<rect x="104" y="58" width="36" height="42" rx="6" fill="#efb041ff"/>
+<rect x="146" y="58" width="36" height="42" rx="6" fill="#ec5b56ff"/>
+<rect x="188" y="58" width="36" height="42" rx="6" fill="#3b81e9ff"/>
+<rect x="230" y="58" width="36" height="42" rx="6" fill="#8e8c98ff"/>
+<rect x="272" y="58" width="36" height="42" rx="6" fill="#55b5a6ff"/>
+<rect x="20" y="128" width="105" height="28" rx="14" fill="#4b6f5aff"/><text x="72" y="147" fill="#fdfdfdff" font-size="13" text-anchor="middle">Continue</text><text x="306" y="147" fill="#636261ff" font-family="monospace" text-anchor="end" font-size="13">#4b6f5aff</text></g>
+<g transform="translate(382 84)"><rect width="328" height="180" rx="16" fill="#191b1aff"/><text x="20" y="36" fill="#d9dcd9ff" font-size="17" font-weight="500">森林暗色</text><text x="307" y="36" text-anchor="end" fill="#b3bab4ff" font-size="12">forest-dark</text>
+<rect x="20" y="58" width="36" height="42" rx="6" fill="#4d9c61ff"/>
+<rect x="62" y="58" width="36" height="42" rx="6" fill="#73cd94ff"/>
+<rect x="104" y="58" width="36" height="42" rx="6" fill="#faad14ff"/>
+<rect x="146" y="58" width="36" height="42" rx="6" fill="#ff4d4fff"/>
+<rect x="188" y="58" width="36" height="42" rx="6" fill="#0b83f1ff"/>
+<rect x="230" y="58" width="36" height="42" rx="6" fill="#b3b0bdff"/>
+<rect x="272" y="58" width="36" height="42" rx="6" fill="#4dd4c4ff"/>
+<rect x="20" y="128" width="105" height="28" rx="14" fill="#4d9c61ff"/><text x="72" y="147" fill="#080807ff" font-size="13" text-anchor="middle">Continue</text><text x="306" y="147" fill="#b3bab4ff" font-family="monospace" text-anchor="end" font-size="13">#4d9c61ff</text></g>
+<g transform="translate(728 84)"><rect width="328" height="180" rx="16" fill="#f9fbf9ff"/><text x="20" y="36" fill="#2f4b2dff" font-size="17" font-weight="500">薄荷亮色</text><text x="307" y="36" text-anchor="end" fill="#536157ff" font-size="12">mint-light</text>
+<rect x="20" y="58" width="36" height="42" rx="6" fill="#4fa98fff"/>
+<rect x="62" y="58" width="36" height="42" rx="6" fill="#579b6eff"/>
+<rect x="104" y="58" width="36" height="42" rx="6" fill="#efb041ff"/>
+<rect x="146" y="58" width="36" height="42" rx="6" fill="#ec5b56ff"/>
+<rect x="188" y="58" width="36" height="42" rx="6" fill="#3b81e9ff"/>
+<rect x="230" y="58" width="36" height="42" rx="6" fill="#8e8c98ff"/>
+<rect x="272" y="58" width="36" height="42" rx="6" fill="#55b5a6ff"/>
+<rect x="20" y="128" width="105" height="28" rx="14" fill="#277159ff"/><text x="72" y="147" fill="#f7faf8ff" font-size="13" text-anchor="middle">Continue</text><text x="306" y="147" fill="#536157ff" font-family="monospace" text-anchor="end" font-size="13">#277159ff</text></g>
+<g transform="translate(36 284)"><rect width="328" height="180" rx="16" fill="#0b110eff"/><text x="20" y="36" fill="#eaf3efff" font-size="17" font-weight="500">薄荷暗色</text><text x="307" y="36" text-anchor="end" fill="#b0c3baff" font-size="12">mint-dark</text>
+<rect x="20" y="58" width="36" height="42" rx="6" fill="#62c9a8ff"/>
+<rect x="62" y="58" width="36" height="42" rx="6" fill="#73cd94ff"/>
+<rect x="104" y="58" width="36" height="42" rx="6" fill="#faad14ff"/>
+<rect x="146" y="58" width="36" height="42" rx="6" fill="#ff4d4fff"/>
+<rect x="188" y="58" width="36" height="42" rx="6" fill="#0b83f1ff"/>
+<rect x="230" y="58" width="36" height="42" rx="6" fill="#b3b0bdff"/>
+<rect x="272" y="58" width="36" height="42" rx="6" fill="#4dd4c4ff"/>
+<rect x="20" y="128" width="105" height="28" rx="14" fill="#62c9a8ff"/><text x="72" y="147" fill="#07130fff" font-size="13" text-anchor="middle">Continue</text><text x="306" y="147" fill="#b0c3baff" font-family="monospace" text-anchor="end" font-size="13">#62c9a8ff</text></g>
+<g transform="translate(382 284)"><rect width="328" height="180" rx="16" fill="#ffffffff"/><text x="20" y="36" fill="#141414ff" font-size="17" font-weight="500">蜜色亮色</text><text x="307" y="36" text-anchor="end" fill="#636261ff" font-size="12">bee-light</text>
+<rect x="20" y="58" width="36" height="42" rx="6" fill="#0d0d0dff"/>
+<rect x="62" y="58" width="36" height="42" rx="6" fill="#579b6eff"/>
+<rect x="104" y="58" width="36" height="42" rx="6" fill="#efb041ff"/>
+<rect x="146" y="58" width="36" height="42" rx="6" fill="#ec5b56ff"/>
+<rect x="188" y="58" width="36" height="42" rx="6" fill="#3b81e9ff"/>
+<rect x="230" y="58" width="36" height="42" rx="6" fill="#8e8c98ff"/>
+<rect x="272" y="58" width="36" height="42" rx="6" fill="#55b5a6ff"/>
+<rect x="20" y="128" width="105" height="28" rx="14" fill="#0d0d0dff"/><text x="72" y="147" fill="#fdfdfdff" font-size="13" text-anchor="middle">Continue</text><text x="306" y="147" fill="#636261ff" font-family="monospace" text-anchor="end" font-size="13">#0d0d0dff</text></g>
+<g transform="translate(728 284)"><rect width="328" height="180" rx="16" fill="#10110eff"/><text x="20" y="36" fill="#f2f1e8ff" font-size="17" font-weight="500">蜜色暗色</text><text x="307" y="36" text-anchor="end" fill="#c1bfb1ff" font-size="12">bee-dark</text>
+<rect x="20" y="58" width="36" height="42" rx="6" fill="#e0c65cff"/>
+<rect x="62" y="58" width="36" height="42" rx="6" fill="#73cd94ff"/>
+<rect x="104" y="58" width="36" height="42" rx="6" fill="#faad14ff"/>
+<rect x="146" y="58" width="36" height="42" rx="6" fill="#ff4d4fff"/>
+<rect x="188" y="58" width="36" height="42" rx="6" fill="#0b83f1ff"/>
+<rect x="230" y="58" width="36" height="42" rx="6" fill="#b3b0bdff"/>
+<rect x="272" y="58" width="36" height="42" rx="6" fill="#4dd4c4ff"/>
+<rect x="20" y="128" width="105" height="28" rx="14" fill="#e0c65cff"/><text x="72" y="147" fill="#171407ff" font-size="13" text-anchor="middle">Continue</text><text x="306" y="147" fill="#c1bfb1ff" font-family="monospace" text-anchor="end" font-size="13">#e0c65cff</text></g>
+<g transform="translate(36 484)"><rect width="328" height="180" rx="16" fill="#fbfbfaff"/><text x="20" y="36" fill="#202116ff" font-size="17" font-weight="500">羊皮纸亮色</text><text x="307" y="36" text-anchor="end" fill="#4a463cff" font-size="12">light-parchment</text>
+<rect x="20" y="58" width="36" height="42" rx="6" fill="#c96442ff"/>
+<rect x="62" y="58" width="36" height="42" rx="6" fill="#5a7a5eff"/>
+<rect x="104" y="58" width="36" height="42" rx="6" fill="#8a5a00ff"/>
+<rect x="146" y="58" width="36" height="42" rx="6" fill="#c9363eff"/>
+<rect x="188" y="58" width="36" height="42" rx="6" fill="#3b81e9ff"/>
+<rect x="230" y="58" width="36" height="42" rx="6" fill="#8e8c99ff"/>
+<rect x="272" y="58" width="36" height="42" rx="6" fill="#14b8a6ff"/>
+<rect x="20" y="128" width="105" height="28" rx="14" fill="#b05a3bff"/><text x="72" y="147" fill="#fff9f4ff" font-size="13" text-anchor="middle">Continue</text><text x="306" y="147" fill="#4a463cff" font-family="monospace" text-anchor="end" font-size="13">#b05a3bff</text></g>
+<g transform="translate(382 484)"><rect width="328" height="180" rx="16" fill="#151310ff"/><text x="20" y="36" fill="#f1ece5ff" font-size="17" font-weight="500">羊皮纸暗色</text><text x="307" y="36" text-anchor="end" fill="#c2b7acff" font-size="12">parchment-dark</text>
+<rect x="20" y="58" width="36" height="42" rx="6" fill="#e08a68ff"/>
+<rect x="62" y="58" width="36" height="42" rx="6" fill="#73cd94ff"/>
+<rect x="104" y="58" width="36" height="42" rx="6" fill="#faad14ff"/>
+<rect x="146" y="58" width="36" height="42" rx="6" fill="#ff4d4fff"/>
+<rect x="188" y="58" width="36" height="42" rx="6" fill="#0b83f1ff"/>
+<rect x="230" y="58" width="36" height="42" rx="6" fill="#b3b0bdff"/>
+<rect x="272" y="58" width="36" height="42" rx="6" fill="#4dd4c4ff"/>
+<rect x="20" y="128" width="105" height="28" rx="14" fill="#e08a68ff"/><text x="72" y="147" fill="#1b0e09ff" font-size="13" text-anchor="middle">Continue</text><text x="306" y="147" fill="#c2b7acff" font-family="monospace" text-anchor="end" font-size="13">#e08a68ff</text></g>
+<g transform="translate(728 484)"><rect width="328" height="180" rx="16" fill="#ffffffff"/><text x="20" y="36" fill="#141414ff" font-size="17" font-weight="500">基础亮色</text><text x="307" y="36" text-anchor="end" fill="#636261ff" font-size="12">light</text>
+<rect x="20" y="58" width="36" height="42" rx="6" fill="#4b6f5aff"/>
+<rect x="62" y="58" width="36" height="42" rx="6" fill="#579b6eff"/>
+<rect x="104" y="58" width="36" height="42" rx="6" fill="#efb041ff"/>
+<rect x="146" y="58" width="36" height="42" rx="6" fill="#ec5b56ff"/>
+<rect x="188" y="58" width="36" height="42" rx="6" fill="#3b81e9ff"/>
+<rect x="230" y="58" width="36" height="42" rx="6" fill="#8e8c98ff"/>
+<rect x="272" y="58" width="36" height="42" rx="6" fill="#55b5a6ff"/>
+<rect x="20" y="128" width="105" height="28" rx="14" fill="#4b6f5aff"/><text x="72" y="147" fill="#fdfdfdff" font-size="13" text-anchor="middle">Continue</text><text x="306" y="147" fill="#636261ff" font-family="monospace" text-anchor="end" font-size="13">#4b6f5aff</text></g>
+</svg>

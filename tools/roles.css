@@ -1,0 +1,35 @@
+/* Semantic combinations for portable and compatibility components. */
+:root, [data-theme], [data-q-theme] {
+  --q-artifact-rail-width: 280px;
+  --q-window-controls-width: 138px;
+  --q-window-wash: linear-gradient(var(--q-shell), var(--q-shell));
+  --q-natural-shadow-sm: 0 1px 1px var(--q-shadow-color-1), 0 4px 12px -6px var(--q-shadow-color-2), inset 0 1px 0 var(--q-shadow-color-3);
+  --q-natural-shadow-md: 0 8px 18px -8px var(--q-shadow-color-2), 0 18px 42px -20px var(--q-shadow-color-4), inset 0 1px 0 color-mix(in srgb, var(--q-bg-base) 72%, transparent);
+  --q-tooltip-bg: var(--q-bg-highlight);
+  --q-tooltip-text: var(--q-text-on-primary);
+  --q-glass-bg: var(--q-bg-container);
+  --q-glass-blur: none;
+  --q-glass-blur-strong: none;
+  --q-glass-gradient: var(--q-bg-container);
+  --q-glass-shadow: var(--q-natural-shadow-md);
+  --q-aurora-gradient: radial-gradient(ellipse at 50% -10%, color-mix(in srgb, var(--q-primary) 10%, transparent), transparent 66%);
+  --q-gradient-text: linear-gradient(100deg, var(--q-text) 20%, var(--q-primary) 100%);
+  --q-gradient-composer: linear-gradient(0deg, var(--q-bg-base) 68%, var(--q-fill-quaternary) 100%);
+  --q-noise-image: none;
+  --q-noise-size: 50px;
+  --q-noise-opacity: 0;
+  --q-scroll-fade-size: min(12%, 40px);
+  --q-field-radius: 144px;
+  --q-theme-transition-duration: 160ms;
+  --q-pane-shadow: -4px 0 12px -8px var(--q-shadow-color-2);
+  --q-activity-bg: var(--q-bg-base);
+}
+:is([data-theme$="dark"], [data-q-theme$="dark"]) {
+  --q-activity-bg: color-mix(in srgb, var(--q-bg-base) 60%, var(--q-bg-container));
+  --q-gradient-composer: linear-gradient(0deg, var(--q-bg-base) 68%, color-mix(in srgb, var(--q-bg-base) 62%, var(--q-fill-quaternary)) 100%);
+}
+[data-visual-effects="off"] {
+  --q-aurora-gradient: none;
+  --q-gradient-text: none;
+  --q-theme-transition-duration: 0ms;
+}

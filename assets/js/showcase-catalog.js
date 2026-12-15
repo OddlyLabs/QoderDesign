@@ -28,6 +28,11 @@
     ['Terminal', 'terminal', 'content', '终端 命令行 控制台 terminal console shell', '.q-terminal', 1],
     ['Chart', 'chart', 'content', '图表 数据 折线 可视化 chart graph plot', '.q-chart', 1],
     ['Empty state / 空状态', 'empty-state', 'feedback', '空状态 无数据 empty state stacked', '.q-empty', 1],
+    ['Data table / 数据表格', 'table', 'content', '表格 排序 分页 搜索 选择 数据 table grid pagination', '[data-q-table]', 1],
+    ['Split view / 分栏', 'split', 'navigation', '分栏 面板 拖动 split resize pane', '[data-q-split]', 1],
+    ['Timeline / 时间线', 'timeline', 'content', '活动 更新日志 timeline log', '.q-timeline', 1],
+    ['Copy block / 命令复制', 'snippet', 'actions', '复制 代码 copy command snippet', '[data-q-snippet]', 1],
+    ['Disclosure / 折叠详情', 'disclosure', 'content', '折叠 详情 accordion disclosure', '.q-disclosure', 1],
     ['Markdown & code', 'markdown', 'content', '正文 代码 排版 prose markdown code typography', '.q-prose', 1],
     ['四条设计原则', 'principles', 'content', '原则 设计 principles design language', null, 0]
   ];
@@ -129,7 +134,7 @@
         open.setAttribute('data-dk-code-open', '');
         open.setAttribute('aria-haspopup', 'dialog');
         open.setAttribute('aria-controls', 'code-dialog');
-        open.setAttribute('aria-label', `示例代码 · ${title}`);
+        open.setAttribute('aria-label', `示例代码 HTML · ${title}`);
         open.innerHTML = `${icon('code')}示例代码<span>HTML</span>`;
         const pre = document.createElement('pre');
         pre.className = 'dk-code';
@@ -349,6 +354,7 @@
     });
     const shortcut = /Mac|iPhone|iPad/.test(navigator.platform) ? '⌘ K' : 'Ctrl K';
     $$('[data-dk-shortcut]').forEach((label) => { label.textContent = shortcut; });
+    $('.dk-search-trigger')?.setAttribute('aria-label', `搜索 ${shortcut} · 组件与命令`);
   }
 
   // Build snippets and commands before the existing interaction layer binds them.

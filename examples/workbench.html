@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="forest-light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>松间 · 研究笔记</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../assets/css/workbench.css">
+  <style>
+    body { margin: 0; }
+    #notes { height: 100dvh; padding: 6px; box-sizing: border-box; background: var(--q-shell); }
+  </style>
+</head>
+<body>
+  <main id="notes"></main>
+  <script src="../assets/js/qoder-icons.js"></script>
+  <script src="../assets/js/qoder-ui.js"></script>
+  <script src="../assets/js/workbench.js"></script>
+  <script>
+    const books = ['随手记', '阅读摘录', '项目观察'];
+    const storageKey = 'songjian-notes-v1';
+    let notes = [];
+    try {
+      const stored = JSON.parse(localStorage.getItem(storageKey) || '[]');
+      if (Array.isArray(stored)) notes = stored.filter(note => note && typeof note.text === 'string' &&
+        Number.isInteger(note.book) && books[note.book] && typeof note.day === 'string');
+    } catch {}
+    const app = QWorkbench.createWorkbench(document.querySelector('#notes'), {
+      title: '松间笔记', heading: '今天有什么新发现？', description: '记录一个观察，或者一句想留住的话。',
+      writeLabel: '写笔记', placeholder: '写下此刻的想法…', submitLabel: '保存笔记', activityLabel: '写作记录',
+      sections: books, sectionLabel: '笔记本', allLabel: '全部笔记',
+      onSelect: paint,
+      onSubmit(text, view) {
+        notes.push({ book: Math.max(0, view.selected), day: new Date().toDateString(), text });
+        paint();
+        try { localStorage.setItem(storageKey, JSON.stringify(notes)); }
+        catch { view.status.textContent = '浏览器存储不可用，本次记录仅在当前页面保留'; }
+      }
+    });
+    function paint() {
+      const visible = notes.filter(note => app.selected === -1 || note.book === app.selected);
+      const counts = new Map();
+      for (const note of visible) counts.set(note.day, (counts.get(note.day) || 0) + 1);
+      const today = new Date();
+      const dates = Array.from({ length: 371 }, (_, i) => {
+        const d = new Date(today); d.setDate(today.getDate() - 370 + i); return d;
+      });
+      const labels = dates.flatMap((date, i) => date.getDate() === 1 && i < 364 ? [[Math.floor(i / 7) + 1, (date.getMonth() + 1) + '月']] : []);
+      app.setActivity(dates.map(date => {
+        const count = counts.get(date.toDateString()) || 0;
+        return { level: Math.min(5, count), label: date.toLocaleDateString() + ' · ' + count + ' 条笔记' };
+      }), labels);
+      app.setEntries(visible.map(note => note.text), { showActivity: app.selected === -1 });
+      app.status.textContent = (books[app.selected] || '全部笔记') + ' · ' + visible.length + ' 条';
+    }
+    paint();
+  </script>
+</body>
+</html>

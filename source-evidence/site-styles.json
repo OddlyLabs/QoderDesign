@@ -1,0 +1,3152 @@
+[
+  {
+    "url": "https://blog.qoder.com/zh",
+    "sizes": {
+      "390": {
+        ".qb-card": {
+          "fontSize": "16px",
+          "lineHeight": "25.6px",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(20, 20, 20)",
+          "display": "block"
+        },
+        ".adoc-search-trigger": {
+          "fontSize": "14px",
+          "lineHeight": "20px",
+          "fontWeight": "400",
+          "padding": "6px 10px",
+          "gap": "10px",
+          "borderRadius": "12px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "oklch(0.551 0.027 264.364)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "borderTopColor": "rgb(230, 230, 230)",
+          "display": "flex"
+        }
+      },
+      "1440": {
+        ".qb-card": {
+          "fontSize": "16px",
+          "lineHeight": "25.6px",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(20, 20, 20)",
+          "display": "block"
+        },
+        ".adoc-search-trigger": {
+          "fontSize": "14px",
+          "lineHeight": "20px",
+          "fontWeight": "400",
+          "padding": "6px 10px",
+          "gap": "10px",
+          "borderRadius": "12px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "oklch(0.551 0.027 264.364)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "borderTopColor": "rgb(230, 230, 230)",
+          "display": "flex"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://changelog.qoder.cn/app",
+    "sizes": {
+      "390": {
+        ".changelog-page": {
+          "fontSize": "16px",
+          "lineHeight": "28px",
+          "fontWeight": "400",
+          "padding": "56px 24px 100px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "1120px",
+          "minHeight": "0px",
+          "color": "rgb(36, 41, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(36, 41, 51)",
+          "display": "block"
+        },
+        ".adoc-search-trigger": {
+          "fontSize": "14px",
+          "lineHeight": "21px",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "10px",
+          "borderRadius": "10px",
+          "maxWidth": "24px",
+          "minHeight": "0px",
+          "color": "oklch(0.551 0.027 264.364)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "oklch(0.551 0.027 264.364)",
+          "display": "flex"
+        }
+      },
+      "1440": {
+        ".changelog-page": {
+          "fontSize": "16px",
+          "lineHeight": "28px",
+          "fontWeight": "400",
+          "padding": "56px 24px 100px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "1120px",
+          "minHeight": "0px",
+          "color": "rgb(36, 41, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(36, 41, 51)",
+          "display": "block"
+        },
+        ".adoc-search-trigger": {
+          "fontSize": "14px",
+          "lineHeight": "21px",
+          "fontWeight": "400",
+          "padding": "0px 14px",
+          "gap": "10px",
+          "borderRadius": "10px",
+          "maxWidth": "350px",
+          "minHeight": "0px",
+          "color": "oklch(0.551 0.027 264.364)",
+          "backgroundColor": "oklab(0.967792 -0.00152471 -0.00199145)",
+          "borderTopColor": "oklch(0.551 0.027 264.364)",
+          "display": "flex"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://changelog.qoder.com/zh/app",
+    "sizes": {
+      "390": {
+        ".changelog-page": {
+          "fontSize": "16px",
+          "lineHeight": "28px",
+          "fontWeight": "400",
+          "padding": "56px 24px 100px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "1120px",
+          "minHeight": "0px",
+          "color": "rgb(36, 41, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(36, 41, 51)",
+          "display": "block"
+        },
+        ".adoc-search-trigger": {
+          "fontSize": "14px",
+          "lineHeight": "21px",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "10px",
+          "borderRadius": "10px",
+          "maxWidth": "24px",
+          "minHeight": "0px",
+          "color": "oklch(0.551 0.027 264.364)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "oklch(0.551 0.027 264.364)",
+          "display": "flex"
+        }
+      },
+      "1440": {
+        ".changelog-page": {
+          "fontSize": "16px",
+          "lineHeight": "28px",
+          "fontWeight": "400",
+          "padding": "56px 24px 100px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "1120px",
+          "minHeight": "0px",
+          "color": "rgb(36, 41, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(36, 41, 51)",
+          "display": "block"
+        },
+        ".adoc-search-trigger": {
+          "fontSize": "14px",
+          "lineHeight": "21px",
+          "fontWeight": "400",
+          "padding": "0px 14px",
+          "gap": "10px",
+          "borderRadius": "10px",
+          "maxWidth": "350px",
+          "minHeight": "0px",
+          "color": "oklch(0.551 0.027 264.364)",
+          "backgroundColor": "oklab(0.967792 -0.00152471 -0.00199145)",
+          "borderTopColor": "oklch(0.551 0.027 264.364)",
+          "display": "flex"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://docs.qoder.cn/getting-started/individual-edition-quick-start",
+    "sizes": {
+      "390": {
+        ".page-title": {
+          "fontSize": "28px",
+          "lineHeight": "34px",
+          "fontWeight": "600",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(22, 25, 30)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(22, 25, 30)",
+          "display": "block"
+        },
+        ".adoc-search-trigger": {
+          "fontSize": "14px",
+          "lineHeight": "21px",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "10px",
+          "borderRadius": "10px",
+          "maxWidth": "24px",
+          "minHeight": "0px",
+          "color": "oklch(0.551 0.027 264.364)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "oklch(0.551 0.027 264.364)",
+          "display": "flex"
+        },
+        ".adoc-mdx-content": {
+          "fontSize": "16px",
+          "lineHeight": "24px",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "oklch(0.551 0.027 264.364)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "oklch(0.551 0.027 264.364)",
+          "display": "block"
+        }
+      },
+      "1440": {
+        ".page-title": {
+          "fontSize": "36px",
+          "lineHeight": "40px",
+          "fontWeight": "600",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(22, 25, 30)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(22, 25, 30)",
+          "display": "block"
+        },
+        ".adoc-search-trigger": {
+          "fontSize": "14px",
+          "lineHeight": "21px",
+          "fontWeight": "400",
+          "padding": "0px 14px",
+          "gap": "10px",
+          "borderRadius": "10px",
+          "maxWidth": "350px",
+          "minHeight": "0px",
+          "color": "oklch(0.551 0.027 264.364)",
+          "backgroundColor": "oklab(0.967792 -0.00152471 -0.00199145)",
+          "borderTopColor": "oklch(0.551 0.027 264.364)",
+          "display": "flex"
+        },
+        ".adoc-mdx-content": {
+          "fontSize": "16px",
+          "lineHeight": "24px",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "oklch(0.551 0.027 264.364)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "oklch(0.551 0.027 264.364)",
+          "display": "block"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://docs.qoder.com/zh/quick-start",
+    "sizes": {
+      "390": {
+        ".page-title": {
+          "fontSize": "28px",
+          "lineHeight": "34px",
+          "fontWeight": "600",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(22, 25, 30)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(22, 25, 30)",
+          "display": "block"
+        },
+        ".adoc-search-trigger": {
+          "fontSize": "14px",
+          "lineHeight": "21px",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "10px",
+          "borderRadius": "10px",
+          "maxWidth": "24px",
+          "minHeight": "0px",
+          "color": "oklch(0.551 0.027 264.364)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "oklch(0.551 0.027 264.364)",
+          "display": "flex"
+        },
+        ".adoc-mdx-content": {
+          "fontSize": "16px",
+          "lineHeight": "24px",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "oklch(0.551 0.027 264.364)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "oklch(0.551 0.027 264.364)",
+          "display": "block"
+        }
+      },
+      "1440": {
+        ".page-title": {
+          "fontSize": "36px",
+          "lineHeight": "40px",
+          "fontWeight": "600",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(22, 25, 30)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(22, 25, 30)",
+          "display": "block"
+        },
+        ".adoc-search-trigger": {
+          "fontSize": "14px",
+          "lineHeight": "21px",
+          "fontWeight": "400",
+          "padding": "0px 14px",
+          "gap": "10px",
+          "borderRadius": "10px",
+          "maxWidth": "350px",
+          "minHeight": "0px",
+          "color": "oklch(0.551 0.027 264.364)",
+          "backgroundColor": "oklab(0.967792 -0.00152471 -0.00199145)",
+          "borderTopColor": "oklch(0.551 0.027 264.364)",
+          "display": "flex"
+        },
+        ".adoc-mdx-content": {
+          "fontSize": "16px",
+          "lineHeight": "24px",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "oklch(0.551 0.027 264.364)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "oklch(0.551 0.027 264.364)",
+          "display": "block"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://forum.qoder.com/",
+    "sizes": {
+      "390": {
+        ".container": {
+          "fontSize": "16px",
+          "lineHeight": "22.4px",
+          "fontWeight": "400",
+          "padding": "0px 10.72px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "1110px",
+          "minHeight": "0px",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(20, 20, 20)",
+          "display": "block"
+        },
+        "h3": {
+          "fontSize": "18.72px",
+          "lineHeight": "26.208px",
+          "fontWeight": "700",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(20, 20, 20)",
+          "display": "block"
+        }
+      },
+      "1440": {
+        ".container": {
+          "fontSize": "16px",
+          "lineHeight": "22.4px",
+          "fontWeight": "400",
+          "padding": "0px 10.72px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "1110px",
+          "minHeight": "0px",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(20, 20, 20)",
+          "display": "block"
+        },
+        "h3": {
+          "fontSize": "21.112px",
+          "lineHeight": "25.3344px",
+          "fontWeight": "700",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(138, 138, 138)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(138, 138, 138)",
+          "display": "block"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://qoder.cn/",
+    "sizes": {
+      "390": {
+        "FullHeader_cnFullHeader": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "0px 36px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "1680px",
+          "minHeight": "0px",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "flex"
+        },
+        "HeroSection_heroTitle": {
+          "fontSize": "36px",
+          "lineHeight": "48px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "flex"
+        }
+      },
+      "1440": {
+        "FullHeader_cnFullHeader": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "0px 36px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "1680px",
+          "minHeight": "0px",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "flex"
+        },
+        "HeroSection_heroTitle": {
+          "fontSize": "36px",
+          "lineHeight": "48px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "flex"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://qoder.cn/agent-sdk",
+    "sizes": {
+      "390": {
+        "AgentSdkHero_title": {
+          "fontSize": "36px",
+          "lineHeight": "48px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(20, 20, 20)",
+          "display": "block"
+        },
+        "ThreePathsTable_tableCard": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "32px 0px 0px",
+          "gap": "normal",
+          "borderRadius": "16px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "borderTopColor": "rgb(230, 230, 230)",
+          "display": "block"
+        },
+        "ThreePathsTable_cell": {
+          "fontSize": "16px",
+          "lineHeight": "24px",
+          "fontWeight": "500",
+          "padding": "22px 12px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "24px",
+          "color": "rgb(99, 98, 97)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(99, 98, 97)",
+          "display": "table-cell"
+        }
+      },
+      "1440": {
+        "AgentSdkHero_title": {
+          "fontSize": "36px",
+          "lineHeight": "48px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(20, 20, 20)",
+          "display": "block"
+        },
+        "ThreePathsTable_tableCard": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "32px 0px 0px",
+          "gap": "normal",
+          "borderRadius": "16px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "borderTopColor": "rgb(230, 230, 230)",
+          "display": "block"
+        },
+        "ThreePathsTable_cell": {
+          "fontSize": "16px",
+          "lineHeight": "24px",
+          "fontWeight": "500",
+          "padding": "22px 12px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "24px",
+          "color": "rgb(99, 98, 97)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(99, 98, 97)",
+          "display": "table-cell"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://qoder.cn/ambassdors",
+    "sizes": {
+      "390": {
+        "AmbassadorContent_hero": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "48px 20px 64px",
+          "gap": "24px",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgb(242, 244, 242)",
+          "borderTopColor": "rgb(20, 20, 20)",
+          "display": "flex"
+        },
+        "h1": {
+          "fontSize": "26.13px",
+          "lineHeight": "38px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "block"
+        }
+      },
+      "1440": {
+        "AmbassadorContent_hero": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "48px 36px 72px",
+          "gap": "24px",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "711px",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgb(242, 244, 242)",
+          "borderTopColor": "rgb(20, 20, 20)",
+          "display": "flex"
+        },
+        "h1": {
+          "fontSize": "36px",
+          "lineHeight": "48px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "block"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://qoder.cn/cli",
+    "sizes": {
+      "390": {
+        "PlatformInstallCommands_commandBlock": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "4px 12px",
+          "gap": "12px",
+          "borderRadius": "8px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgb(243, 243, 243)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "flex"
+        },
+        "PlatformInstallCommands_commandText": {
+          "fontSize": "12px",
+          "lineHeight": "18px",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(142, 140, 139)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(142, 140, 139)",
+          "display": "block"
+        }
+      },
+      "1440": {
+        "PlatformInstallCommands_commandBlock": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "4px 12px",
+          "gap": "12px",
+          "borderRadius": "8px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgb(243, 243, 243)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "flex"
+        },
+        "PlatformInstallCommands_commandText": {
+          "fontSize": "12px",
+          "lineHeight": "18px",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(142, 140, 139)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(142, 140, 139)",
+          "display": "block"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://qoder.cn/cloud-agents",
+    "sizes": {
+      "390": {
+        "SDKPanel_card": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "16px",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "flex"
+        },
+        "SDKPanel_commandBlock": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "0px 12px",
+          "gap": "12px",
+          "borderRadius": "8px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "borderTopColor": "rgb(221, 221, 221)",
+          "display": "flex"
+        }
+      },
+      "1440": {
+        "SDKPanel_card": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "16px",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "flex"
+        },
+        "SDKPanel_commandBlock": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "0px 12px",
+          "gap": "12px",
+          "borderRadius": "8px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "borderTopColor": "rgb(221, 221, 221)",
+          "display": "flex"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://qoder.cn/download",
+    "sizes": {
+      "390": {
+        "PageTitle_title": {
+          "fontSize": "32px",
+          "lineHeight": "42px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "12px",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "flex"
+        },
+        "download_sectionTitle": {
+          "fontSize": "20px",
+          "lineHeight": "28px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(20, 20, 20)",
+          "display": "block"
+        },
+        "DownloadCard_downloadCardLeftTitle": {
+          "fontSize": "20px",
+          "lineHeight": "28px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "block"
+        }
+      },
+      "1440": {
+        "PageTitle_title": {
+          "fontSize": "32px",
+          "lineHeight": "42px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "12px",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "flex"
+        },
+        "download_sectionTitle": {
+          "fontSize": "20px",
+          "lineHeight": "28px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(20, 20, 20)",
+          "display": "block"
+        },
+        "DownloadCard_downloadCardLeftTitle": {
+          "fontSize": "20px",
+          "lineHeight": "28px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "block"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://qoder.cn/enterprise",
+    "sizes": {
+      "390": {
+        "EnterpriseCapabilities_card": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "20px 24px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "block"
+        },
+        "EnterpriseCapabilities_cardTitle": {
+          "fontSize": "18px",
+          "lineHeight": "24px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "block"
+        }
+      },
+      "1440": {
+        "EnterpriseCapabilities_card": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "20px 24px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "block"
+        },
+        "EnterpriseCapabilities_cardTitle": {
+          "fontSize": "18px",
+          "lineHeight": "24px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "block"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://qoder.cn/ide",
+    "sizes": {
+      "390": {
+        "PageTitle_title": {
+          "fontSize": "32px",
+          "lineHeight": "42px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "12px",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "flex"
+        },
+        "PageTitle_subtitle": {
+          "fontSize": "18px",
+          "lineHeight": "24px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(131, 130, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(131, 130, 128)",
+          "display": "block"
+        },
+        "ProductStatsFeatures_card": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "20px 22px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgb(249, 249, 249)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "block"
+        }
+      },
+      "1440": {
+        "PageTitle_title": {
+          "fontSize": "32px",
+          "lineHeight": "42px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "12px",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "flex"
+        },
+        "PageTitle_subtitle": {
+          "fontSize": "18px",
+          "lineHeight": "24px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(131, 130, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(131, 130, 128)",
+          "display": "block"
+        },
+        "ProductStatsFeatures_card": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "20px 24px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgb(249, 249, 249)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "block"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://qoder.cn/jetbrains",
+    "sizes": {
+      "390": {
+        "RightPanelContent_title": {
+          "fontSize": "32px",
+          "lineHeight": "42px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(20, 20, 20)",
+          "display": "block"
+        },
+        "RightPanelContent_description": {
+          "fontSize": "14px",
+          "lineHeight": "20px",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(131, 130, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(131, 130, 128)",
+          "display": "block"
+        }
+      },
+      "1440": {
+        "RightPanelContent_title": {
+          "fontSize": "32px",
+          "lineHeight": "42px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(20, 20, 20)",
+          "display": "block"
+        },
+        "RightPanelContent_description": {
+          "fontSize": "14px",
+          "lineHeight": "20px",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(131, 130, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(131, 130, 128)",
+          "display": "block"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://qoder.cn/landing",
+    "sizes": {
+      "390": {
+        "LandingContent_heroTitle": {
+          "fontSize": "32px",
+          "lineHeight": "42px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "block"
+        },
+        "LandingContent_featureCard": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "24px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgb(243, 243, 243)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "block"
+        }
+      },
+      "1440": {
+        "LandingContent_heroTitle": {
+          "fontSize": "32px",
+          "lineHeight": "42px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "block"
+        },
+        "LandingContent_featureCard": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "24px 60px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgb(243, 243, 243)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "block"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://qoder.cn/marketplace",
+    "sizes": {
+      "390": {
+        "SkillsHeroSection_title": {
+          "fontSize": "32px",
+          "lineHeight": "42px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(20, 20, 20)",
+          "display": "block"
+        },
+        "SearchAutocomplete_input": {
+          "fontSize": "16px",
+          "lineHeight": "22px",
+          "fontWeight": "400",
+          "padding": "0px 11px 0px 42px",
+          "gap": "normal",
+          "borderRadius": "12px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "borderTopColor": "rgb(230, 230, 230)",
+          "display": "inline-block"
+        },
+        "CatalogSection_grid": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "20px",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "grid"
+        }
+      },
+      "1440": {
+        "SkillsHeroSection_title": {
+          "fontSize": "32px",
+          "lineHeight": "42px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(20, 20, 20)",
+          "display": "block"
+        },
+        "SearchAutocomplete_input": {
+          "fontSize": "16px",
+          "lineHeight": "22px",
+          "fontWeight": "400",
+          "padding": "0px 11px 0px 42px",
+          "gap": "normal",
+          "borderRadius": "12px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "borderTopColor": "rgb(230, 230, 230)",
+          "display": "inline-block"
+        },
+        "CatalogSection_grid": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "20px",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "grid"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://qoder.cn/mobile",
+    "sizes": {
+      "390": {
+        "MobileFeatures_card": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "20px 0px 0px",
+          "gap": "normal",
+          "borderRadius": "16px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgb(242, 244, 242)",
+          "borderTopColor": "rgb(230, 230, 230)",
+          "display": "flex"
+        },
+        "SectionHeader_title": {
+          "fontSize": "24px",
+          "lineHeight": "32px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(20, 20, 20)",
+          "display": "block"
+        }
+      },
+      "1440": {
+        "MobileFeatures_card": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "26px 0px 0px",
+          "gap": "normal",
+          "borderRadius": "16px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgb(242, 244, 242)",
+          "borderTopColor": "rgb(230, 230, 230)",
+          "display": "flex"
+        },
+        "SectionHeader_title": {
+          "fontSize": "32px",
+          "lineHeight": "42px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(20, 20, 20)",
+          "display": "block"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://qoder.cn/qoder",
+    "sizes": {
+      "390": {
+        "QoderHero_title": {
+          "fontSize": "30px",
+          "lineHeight": "38px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "520px",
+          "minHeight": "auto",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(20, 20, 20)",
+          "display": "block"
+        },
+        "QoderHero_description": {
+          "fontSize": "14px",
+          "lineHeight": "22px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "320px",
+          "minHeight": "auto",
+          "color": "rgb(131, 130, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(131, 130, 128)",
+          "display": "block"
+        }
+      },
+      "1440": {
+        "QoderHero_title": {
+          "fontSize": "36px",
+          "lineHeight": "48px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(20, 20, 20)",
+          "display": "block"
+        },
+        "QoderHero_description": {
+          "fontSize": "16px",
+          "lineHeight": "24px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(131, 130, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(131, 130, 128)",
+          "display": "block"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://qoder.cn/qoderwake",
+    "sizes": {
+      "390": {
+        "HeroSection_title": {
+          "fontSize": "32px",
+          "lineHeight": "40px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(20, 20, 20)",
+          "display": "flex"
+        },
+        "HeroSection_subtitle": {
+          "fontSize": "14px",
+          "lineHeight": "22px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "100%",
+          "minHeight": "auto",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(20, 20, 20)",
+          "display": "block"
+        }
+      },
+      "1440": {
+        "HeroSection_title": {
+          "fontSize": "36px",
+          "lineHeight": "48px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(20, 20, 20)",
+          "display": "flex"
+        },
+        "HeroSection_subtitle": {
+          "fontSize": "36px",
+          "lineHeight": "48px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(20, 20, 20)",
+          "display": "block"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://qoder.cn/security",
+    "sizes": {
+      "390": {
+        "PageTitle_title": {
+          "fontSize": "32px",
+          "lineHeight": "42px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "12px",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "flex"
+        },
+        "ProductStatsFeatures_card": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "20px 22px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgb(249, 249, 249)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "block"
+        }
+      },
+      "1440": {
+        "PageTitle_title": {
+          "fontSize": "32px",
+          "lineHeight": "42px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "12px",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "flex"
+        },
+        "ProductStatsFeatures_card": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "20px 24px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgb(249, 249, 249)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "block"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://qoder.cn/voice",
+    "sizes": {
+      "390": {
+        "PageTitle_title": {
+          "fontSize": "32px",
+          "lineHeight": "42px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "12px",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "flex"
+        },
+        "RightPanelContent_description": {
+          "fontSize": "14px",
+          "lineHeight": "20px",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(131, 130, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(131, 130, 128)",
+          "display": "block"
+        }
+      },
+      "1440": {
+        "PageTitle_title": {
+          "fontSize": "32px",
+          "lineHeight": "42px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "12px",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "flex"
+        },
+        "RightPanelContent_description": {
+          "fontSize": "14px",
+          "lineHeight": "20px",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(131, 130, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(131, 130, 128)",
+          "display": "block"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://qoder.com/",
+    "sizes": {
+      "390": {
+        "FullHeader_fullHeader": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "0px 36px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "1680px",
+          "minHeight": "0px",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "flex"
+        },
+        "HeroSection_heroTitle": {
+          "fontSize": "36px",
+          "lineHeight": "48px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "flex"
+        }
+      },
+      "1440": {
+        "FullHeader_fullHeader": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "0px 36px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "1680px",
+          "minHeight": "0px",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "flex"
+        },
+        "HeroSection_heroTitle": {
+          "fontSize": "36px",
+          "lineHeight": "48px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "flex"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://qoder.com/zh",
+    "sizes": {
+      "390": {
+        "FullHeader_fullHeader": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "0px 36px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "1680px",
+          "minHeight": "0px",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "flex"
+        },
+        "HeroSection_heroTitle": {
+          "fontSize": "36px",
+          "lineHeight": "48px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "flex"
+        },
+        "HeroSection_heroDescription": {
+          "fontSize": "16px",
+          "lineHeight": "22px",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "411px",
+          "minHeight": "auto",
+          "color": "rgb(131, 130, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(131, 130, 128)",
+          "display": "block"
+        }
+      },
+      "1440": {
+        "FullHeader_fullHeader": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "0px 36px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "1680px",
+          "minHeight": "0px",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "flex"
+        },
+        "HeroSection_heroTitle": {
+          "fontSize": "36px",
+          "lineHeight": "48px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "flex"
+        },
+        "HeroSection_heroDescription": {
+          "fontSize": "16px",
+          "lineHeight": "22px",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "411px",
+          "minHeight": "auto",
+          "color": "rgb(131, 130, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(131, 130, 128)",
+          "display": "block"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://qoder.com/zh/about-us",
+    "sizes": {
+      "390": {
+        "about-us_title": {
+          "fontSize": "32px",
+          "lineHeight": "42px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "block"
+        }
+      },
+      "1440": {
+        "about-us_title": {
+          "fontSize": "32px",
+          "lineHeight": "42px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "block"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://qoder.com/zh/agent-sdk",
+    "sizes": {
+      "390": {
+        "ThreePathsTable_tableCard": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "32px 0px 0px",
+          "gap": "normal",
+          "borderRadius": "16px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "borderTopColor": "rgb(230, 230, 230)",
+          "display": "block"
+        },
+        "ThreePathsTable_colHead": {
+          "fontSize": "16px",
+          "lineHeight": "24px",
+          "fontWeight": "500",
+          "padding": "12px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "24px",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(20, 20, 20)",
+          "display": "table-cell"
+        },
+        "ThreePathsTable_cell": {
+          "fontSize": "16px",
+          "lineHeight": "24px",
+          "fontWeight": "500",
+          "padding": "22px 12px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "24px",
+          "color": "rgb(99, 98, 97)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(99, 98, 97)",
+          "display": "table-cell"
+        }
+      },
+      "1440": {
+        "ThreePathsTable_tableCard": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "32px 0px 0px",
+          "gap": "normal",
+          "borderRadius": "16px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "borderTopColor": "rgb(230, 230, 230)",
+          "display": "block"
+        },
+        "ThreePathsTable_colHead": {
+          "fontSize": "16px",
+          "lineHeight": "24px",
+          "fontWeight": "500",
+          "padding": "12px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "24px",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(20, 20, 20)",
+          "display": "table-cell"
+        },
+        "ThreePathsTable_cell": {
+          "fontSize": "16px",
+          "lineHeight": "24px",
+          "fontWeight": "500",
+          "padding": "22px 12px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "24px",
+          "color": "rgb(99, 98, 97)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(99, 98, 97)",
+          "display": "table-cell"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://qoder.com/zh/cli",
+    "sizes": {
+      "390": {
+        "PlatformInstallCommands_commandBlock": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "4px 12px",
+          "gap": "12px",
+          "borderRadius": "8px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgb(243, 243, 243)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "flex"
+        },
+        "PlatformInstallCommands_commandText": {
+          "fontSize": "12px",
+          "lineHeight": "18px",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(142, 140, 139)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(142, 140, 139)",
+          "display": "block"
+        },
+        "PlatformInstallCommands_copyBtn": {
+          "fontSize": "14px",
+          "lineHeight": "36px",
+          "fontWeight": "500",
+          "padding": "6px",
+          "gap": "6px",
+          "borderRadius": "4px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(99, 98, 97)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(99, 98, 97)",
+          "display": "flex"
+        }
+      },
+      "1440": {
+        "PlatformInstallCommands_commandBlock": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "4px 12px",
+          "gap": "12px",
+          "borderRadius": "8px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgb(243, 243, 243)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "flex"
+        },
+        "PlatformInstallCommands_commandText": {
+          "fontSize": "12px",
+          "lineHeight": "18px",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(142, 140, 139)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(142, 140, 139)",
+          "display": "block"
+        },
+        "PlatformInstallCommands_copyBtn": {
+          "fontSize": "14px",
+          "lineHeight": "36px",
+          "fontWeight": "500",
+          "padding": "6px",
+          "gap": "6px",
+          "borderRadius": "4px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(99, 98, 97)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(99, 98, 97)",
+          "display": "flex"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://qoder.com/zh/cloud-agents",
+    "sizes": {
+      "390": {
+        "SDKPanel_card": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "16px",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "flex"
+        },
+        "SDKPanel_commandBlock": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "0px 12px",
+          "gap": "12px",
+          "borderRadius": "8px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "borderTopColor": "rgb(221, 221, 221)",
+          "display": "flex"
+        }
+      },
+      "1440": {
+        "SDKPanel_card": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "16px",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "flex"
+        },
+        "SDKPanel_commandBlock": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "0px 12px",
+          "gap": "12px",
+          "borderRadius": "8px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "borderTopColor": "rgb(221, 221, 221)",
+          "display": "flex"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://qoder.com/zh/contact-sales",
+    "sizes": {
+      "390": {
+        "Input_input": {
+          "fontSize": "14px",
+          "lineHeight": "20px",
+          "fontWeight": "400",
+          "padding": "0px 14px",
+          "gap": "normal",
+          "borderRadius": "6px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "borderTopColor": "rgb(230, 230, 230)",
+          "display": "block"
+        },
+        "ContactSalesCard_contactSalesCard": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "12px",
+          "maxWidth": "1320px",
+          "minHeight": "0px",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgb(253, 253, 253)",
+          "borderTopColor": "rgb(230, 230, 230)",
+          "display": "flex"
+        }
+      },
+      "1440": {
+        "Input_input": {
+          "fontSize": "14px",
+          "lineHeight": "20px",
+          "fontWeight": "400",
+          "padding": "0px 14px",
+          "gap": "normal",
+          "borderRadius": "6px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "borderTopColor": "rgb(230, 230, 230)",
+          "display": "block"
+        },
+        "ContactSalesCard_contactSalesCard": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "12px",
+          "maxWidth": "1320px",
+          "minHeight": "0px",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgb(253, 253, 253)",
+          "borderTopColor": "rgb(230, 230, 230)",
+          "display": "grid"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://qoder.com/zh/download",
+    "sizes": {
+      "390": {
+        "download_sectionTitle": {
+          "fontSize": "20px",
+          "lineHeight": "28px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(20, 20, 20)",
+          "display": "block"
+        },
+        "DownloadCard_downloadCard": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "16px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "borderTopColor": "rgb(230, 230, 230)",
+          "display": "flex"
+        },
+        "DownloadCard_downloadCardLeftTitle": {
+          "fontSize": "20px",
+          "lineHeight": "28px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "block"
+        },
+        "DownloadCard_downloadCardLeftDesc": {
+          "fontSize": "16px",
+          "lineHeight": "22px",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "858px",
+          "minHeight": "auto",
+          "color": "rgb(131, 130, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(131, 130, 128)",
+          "display": "block"
+        }
+      },
+      "1440": {
+        "download_sectionTitle": {
+          "fontSize": "20px",
+          "lineHeight": "28px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(20, 20, 20)",
+          "display": "block"
+        },
+        "DownloadCard_downloadCard": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "16px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "borderTopColor": "rgb(230, 230, 230)",
+          "display": "flex"
+        },
+        "DownloadCard_downloadCardLeftTitle": {
+          "fontSize": "20px",
+          "lineHeight": "28px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "block"
+        },
+        "DownloadCard_downloadCardLeftDesc": {
+          "fontSize": "16px",
+          "lineHeight": "22px",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "858px",
+          "minHeight": "auto",
+          "color": "rgb(131, 130, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(131, 130, 128)",
+          "display": "block"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://qoder.com/zh/enterprise",
+    "sizes": {
+      "390": {
+        "EnterpriseCapabilities_card": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "20px 24px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "block"
+        },
+        "EnterpriseCapabilities_cardTitle": {
+          "fontSize": "18px",
+          "lineHeight": "24px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "block"
+        },
+        "EnterpriseCapabilities_cardDesc": {
+          "fontSize": "14px",
+          "lineHeight": "20px",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(131, 130, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(131, 130, 128)",
+          "display": "block"
+        }
+      },
+      "1440": {
+        "EnterpriseCapabilities_card": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "20px 24px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "block"
+        },
+        "EnterpriseCapabilities_cardTitle": {
+          "fontSize": "18px",
+          "lineHeight": "24px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "block"
+        },
+        "EnterpriseCapabilities_cardDesc": {
+          "fontSize": "14px",
+          "lineHeight": "20px",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(131, 130, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(131, 130, 128)",
+          "display": "block"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://qoder.com/zh/ide",
+    "sizes": {
+      "390": {
+        "PageTitle_title": {
+          "fontSize": "32px",
+          "lineHeight": "42px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "12px",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "flex"
+        },
+        "PageTitle_subtitle": {
+          "fontSize": "18px",
+          "lineHeight": "24px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(131, 130, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(131, 130, 128)",
+          "display": "block"
+        },
+        "ProductStatsFeatures_card": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "20px 22px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgb(249, 249, 249)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "block"
+        }
+      },
+      "1440": {
+        "PageTitle_title": {
+          "fontSize": "32px",
+          "lineHeight": "42px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "12px",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "flex"
+        },
+        "PageTitle_subtitle": {
+          "fontSize": "18px",
+          "lineHeight": "24px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(131, 130, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(131, 130, 128)",
+          "display": "block"
+        },
+        "ProductStatsFeatures_card": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "20px 24px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgb(249, 249, 249)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "block"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://qoder.com/zh/jetbrains",
+    "sizes": {
+      "390": {
+        "RightPanelContent_title": {
+          "fontSize": "32px",
+          "lineHeight": "42px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(20, 20, 20)",
+          "display": "block"
+        },
+        "RightPanelContent_description": {
+          "fontSize": "14px",
+          "lineHeight": "20px",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(131, 130, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(131, 130, 128)",
+          "display": "block"
+        }
+      },
+      "1440": {
+        "RightPanelContent_title": {
+          "fontSize": "32px",
+          "lineHeight": "42px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(20, 20, 20)",
+          "display": "block"
+        },
+        "RightPanelContent_description": {
+          "fontSize": "14px",
+          "lineHeight": "20px",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(131, 130, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(131, 130, 128)",
+          "display": "block"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://qoder.com/zh/marketplace",
+    "sizes": {
+      "390": {
+        "SkillsHeroSection_title": {
+          "fontSize": "32px",
+          "lineHeight": "42px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(20, 20, 20)",
+          "display": "block"
+        },
+        "SearchAutocomplete_inputWrapper": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "block"
+        },
+        "SearchAutocomplete_input": {
+          "fontSize": "16px",
+          "lineHeight": "22px",
+          "fontWeight": "400",
+          "padding": "0px 11px 0px 42px",
+          "gap": "normal",
+          "borderRadius": "12px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "borderTopColor": "rgb(230, 230, 230)",
+          "display": "inline-block"
+        },
+        "CatalogSection_grid": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "20px",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "grid"
+        }
+      },
+      "1440": {
+        "SkillsHeroSection_title": {
+          "fontSize": "32px",
+          "lineHeight": "42px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(20, 20, 20)",
+          "display": "block"
+        },
+        "SearchAutocomplete_inputWrapper": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "block"
+        },
+        "SearchAutocomplete_input": {
+          "fontSize": "16px",
+          "lineHeight": "22px",
+          "fontWeight": "400",
+          "padding": "0px 11px 0px 42px",
+          "gap": "normal",
+          "borderRadius": "12px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "borderTopColor": "rgb(230, 230, 230)",
+          "display": "inline-block"
+        },
+        "CatalogSection_grid": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "20px",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "grid"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://qoder.com/zh/mobile",
+    "sizes": {
+      "390": {
+        "MobileFeatures_card": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "20px 0px 0px",
+          "gap": "normal",
+          "borderRadius": "16px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgb(242, 244, 242)",
+          "borderTopColor": "rgb(230, 230, 230)",
+          "display": "flex"
+        },
+        "SectionHeader_title": {
+          "fontSize": "24px",
+          "lineHeight": "32px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "block"
+        }
+      },
+      "1440": {
+        "MobileFeatures_card": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "26px 0px 0px",
+          "gap": "normal",
+          "borderRadius": "16px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgb(242, 244, 242)",
+          "borderTopColor": "rgb(230, 230, 230)",
+          "display": "flex"
+        },
+        "SectionHeader_title": {
+          "fontSize": "32px",
+          "lineHeight": "42px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "block"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://qoder.com/zh/partners",
+    "sizes": {
+      "390": {
+        "PartnerHeroSection_title": {
+          "fontSize": "28px",
+          "lineHeight": "38px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "block"
+        },
+        "PartnerHeroSection_formTitle": {
+          "fontSize": "20px",
+          "lineHeight": "28px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(20, 20, 20)",
+          "display": "block"
+        }
+      },
+      "1440": {
+        "PartnerHeroSection_title": {
+          "fontSize": "34px",
+          "lineHeight": "42px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "block"
+        },
+        "PartnerHeroSection_formTitle": {
+          "fontSize": "20px",
+          "lineHeight": "28px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(20, 20, 20)",
+          "display": "block"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://qoder.com/zh/privacy-policy",
+    "sizes": {
+      "390": {
+        "privacy-policy_productServiceContainer": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "60px 24px",
+          "gap": "40px",
+          "borderRadius": "0px",
+          "maxWidth": "1320px",
+          "minHeight": "0px",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "flex"
+        },
+        "h1": {
+          "fontSize": "24px",
+          "lineHeight": "44px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "block"
+        }
+      },
+      "1440": {
+        "privacy-policy_productServiceContainer": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "80px 60px",
+          "gap": "40px",
+          "borderRadius": "0px",
+          "maxWidth": "1320px",
+          "minHeight": "0px",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "flex"
+        },
+        "h1": {
+          "fontSize": "24px",
+          "lineHeight": "44px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "block"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://qoder.com/zh/product-service",
+    "sizes": {
+      "390": {
+        "product-service_productServiceContainer": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "60px 24px",
+          "gap": "40px",
+          "borderRadius": "0px",
+          "maxWidth": "1320px",
+          "minHeight": "0px",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "flex"
+        },
+        "h1": {
+          "fontSize": "24px",
+          "lineHeight": "44px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "block"
+        }
+      },
+      "1440": {
+        "product-service_productServiceContainer": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "80px 60px",
+          "gap": "40px",
+          "borderRadius": "0px",
+          "maxWidth": "1320px",
+          "minHeight": "0px",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "flex"
+        },
+        "h1": {
+          "fontSize": "24px",
+          "lineHeight": "44px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "block"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://qoder.com/zh/qoder",
+    "sizes": {
+      "390": {
+        "QoderHero_title": {
+          "fontSize": "30px",
+          "lineHeight": "38px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "520px",
+          "minHeight": "auto",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(20, 20, 20)",
+          "display": "block"
+        },
+        "QoderHero_description": {
+          "fontSize": "14px",
+          "lineHeight": "22px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "320px",
+          "minHeight": "auto",
+          "color": "rgb(131, 130, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(131, 130, 128)",
+          "display": "block"
+        },
+        "Button_btn": {
+          "fontSize": "14px",
+          "lineHeight": "36px",
+          "fontWeight": "500",
+          "padding": "0px 20px",
+          "gap": "6px",
+          "borderRadius": "32px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(253, 253, 253)",
+          "backgroundColor": "rgb(37, 90, 65)",
+          "borderTopColor": "rgb(253, 253, 253)",
+          "display": "inline-flex"
+        }
+      },
+      "1440": {
+        "QoderHero_title": {
+          "fontSize": "36px",
+          "lineHeight": "48px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(20, 20, 20)",
+          "display": "block"
+        },
+        "QoderHero_description": {
+          "fontSize": "16px",
+          "lineHeight": "24px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(131, 130, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(131, 130, 128)",
+          "display": "block"
+        },
+        "Button_btn": {
+          "fontSize": "14px",
+          "lineHeight": "36px",
+          "fontWeight": "500",
+          "padding": "0px 20px",
+          "gap": "6px",
+          "borderRadius": "32px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(253, 253, 253)",
+          "backgroundColor": "rgb(37, 90, 65)",
+          "borderTopColor": "rgb(253, 253, 253)",
+          "display": "flex"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://qoder.com/zh/qoderwake",
+    "sizes": {
+      "390": {
+        "HeroSection_title": {
+          "fontSize": "32px",
+          "lineHeight": "40px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(20, 20, 20)",
+          "display": "flex"
+        },
+        "HeroSection_subtitle": {
+          "fontSize": "14px",
+          "lineHeight": "22px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "100%",
+          "minHeight": "auto",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(20, 20, 20)",
+          "display": "block"
+        }
+      },
+      "1440": {
+        "HeroSection_title": {
+          "fontSize": "36px",
+          "lineHeight": "48px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(20, 20, 20)",
+          "display": "flex"
+        },
+        "HeroSection_subtitle": {
+          "fontSize": "36px",
+          "lineHeight": "48px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(20, 20, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(20, 20, 20)",
+          "display": "block"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://qoder.com/zh/security",
+    "sizes": {
+      "390": {
+        "PageTitle_title": {
+          "fontSize": "32px",
+          "lineHeight": "42px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "12px",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "flex"
+        },
+        "ProductStatsFeatures_card": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "20px 22px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgb(249, 249, 249)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "block"
+        }
+      },
+      "1440": {
+        "PageTitle_title": {
+          "fontSize": "32px",
+          "lineHeight": "42px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "12px",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "flex"
+        },
+        "ProductStatsFeatures_card": {
+          "fontSize": "14px",
+          "lineHeight": "normal",
+          "fontWeight": "400",
+          "padding": "20px 24px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgb(249, 249, 249)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "block"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://qoder.com/zh/voice",
+    "sizes": {
+      "390": {
+        "PageTitle_title": {
+          "fontSize": "32px",
+          "lineHeight": "42px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "12px",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "flex"
+        },
+        "RightPanelContent_description": {
+          "fontSize": "14px",
+          "lineHeight": "20px",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(131, 130, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(131, 130, 128)",
+          "display": "block"
+        }
+      },
+      "1440": {
+        "PageTitle_title": {
+          "fontSize": "32px",
+          "lineHeight": "42px",
+          "fontWeight": "500",
+          "padding": "0px",
+          "gap": "12px",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "auto",
+          "color": "rgb(15, 13, 12)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(15, 13, 12)",
+          "display": "flex"
+        },
+        "RightPanelContent_description": {
+          "fontSize": "14px",
+          "lineHeight": "20px",
+          "fontWeight": "400",
+          "padding": "0px",
+          "gap": "normal",
+          "borderRadius": "0px",
+          "maxWidth": "none",
+          "minHeight": "0px",
+          "color": "rgb(131, 130, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderTopColor": "rgb(131, 130, 128)",
+          "display": "block"
+        }
+      }
+    }
+  }
+]

@@ -23,7 +23,7 @@
   }
 
   const THEMES = {
-    light: { label: '默认亮色', accent: 'default', mode: 'light' },
+    light: { label: '基础亮色', accent: 'default', mode: 'light' },
     'forest-light': { label: '森林亮色', accent: 'forest', mode: 'light' },
     'bee-light': { label: '蜜色亮色', accent: 'bee', mode: 'light' },
     'mint-light': { label: '薄荷亮色', accent: 'mint', mode: 'light' },
@@ -74,6 +74,7 @@
     $$('[data-theme-name]').forEach((el) => {
       writeText(el, info.label);
     });
+    $$('[data-q-theme-label]').forEach(el => writeText(el, info.label));
     $$('[data-q-theme-toggle]').forEach((btn) => {
       const use = btn.querySelector('use');
       const href = info.mode === 'dark' ? '#q-i-sun' : '#q-i-moon';
@@ -83,9 +84,6 @@
       const label = caption ? `${caption} · ${action}` : action;
       if (btn.getAttribute('aria-label') !== label) btn.setAttribute('aria-label', label);
       if (btn.getAttribute('title') !== action) btn.setAttribute('title', action);
-    });
-    $$('[data-q-theme-label]').forEach((el) => {
-      writeText(el, info.label);
     });
   }
 
@@ -164,11 +162,29 @@
     try { stored = localStorage.getItem('qdk-theme'); } catch (e) { /* noop */ }
     const current = document.documentElement.dataset.theme;
     const requested = new URLSearchParams(window.location.search).get('theme');
-    const initial = Object.hasOwn(THEMES, requested) ? requested : (Object.hasOwn(THEMES, stored) ? stored : current);
-    QTheme.set(initial || 'light', { persist: false, animate: false });
+    const initial = requested !== null
+      ? (Object.hasOwn(THEMES, requested) ? requested : 'light')
+      : (Object.hasOwn(THEMES, stored) ? stored : current);
+    QTheme.set(initial || 'forest-light', { persist: false, animate: false });
     $$('[data-q-theme-toggle]').forEach((btn) => {
       btn.addEventListener('click', () => QTheme.toggle());
     });
+    // Local files have opaque origins, so the catalog cannot access the frame DOM.
+    if (window.parent !== window && window.name.startsWith('qdk-preview-')) {
+      let syncing = false;
+      window.addEventListener('message', event => {
+        if (event.source !== window.parent || event.origin !== window.origin) return;
+        const data = event.data;
+        if (data?.type !== 'qdk:theme' || !Object.hasOwn(THEMES, data.theme)) return;
+        syncing = true;
+        try { QTheme.set(data.theme, { persist: false, animate: false }); }
+        finally { syncing = false; }
+      });
+      document.addEventListener('q:themechange', () => {
+        if (!syncing) window.parent.postMessage({ type: 'qdk:theme-selected', theme: QTheme.get() },
+          location.protocol === 'file:' ? '*' : location.origin);
+      });
+    }
     document.addEventListener('q:themechange', scheduleTokenRefresh);
     scheduleTokenRefresh();
   }
@@ -575,6 +591,11 @@
     input.addEventListener('keydown', (event) => {
       if (event.isComposing || event.keyCode === 229) return;
       const list = visibleItems();
+      if (event.key === 'Escape') {
+        event.preventDefault();
+        close();
+        return;
+      }
       if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
         event.preventDefault();
         if (!list.length) return;
@@ -971,37 +992,40 @@
     }
   }
 
-  function setupComposers() {
-    $$('[data-chat-composer]').forEach((composer) => {
-      if (composer.dataset.qComposerReady) return;
-      composer.dataset.qComposerReady = 'true';
-      const input = composer.querySelector('[data-q-composer-input]');
-      const send = composer.querySelector('[data-q-composer-send]');
-      if (!input) return;
+  const composerBindings = new WeakSet();
+  function setupComposer(composer) {
+    const input = composer.querySelector('[data-q-composer-input]');
+    const send = composer.querySelector('[data-q-composer-send]');
+    if (!input || composerBindings.has(composer)) return;
+    composerBindings.add(composer);
+    resizeComposer(input);
+    syncComposer(composer);
+    input.addEventListener('input', () => {
       resizeComposer(input);
       syncComposer(composer);
-      input.addEventListener('input', () => {
-        resizeComposer(input);
-        syncComposer(composer);
-        composer.dispatchEvent(new CustomEvent('q:composer-input', { bubbles: true, detail: { value: input.value, composer } }));
-      });
-      input.addEventListener('keydown', (event) => {
-        if (event.key === 'Enter' && !event.shiftKey && !event.isComposing) {
-          event.preventDefault();
-          submitComposer(composer);
-        }
-      });
-      send?.addEventListener('click', () => submitComposer(composer));
-      composer.addEventListener('q:composer-state', () => syncComposer(composer));
-      composer.addEventListener('click', (event) => {
-        const remove = event.target.closest('.q-context-chip__remove, .q-attachment__remove, .q-composer__banner-close');
-        if (!remove) return;
-        remove.closest('.q-context-chip, .q-attachment, .q-composer__banner')?.remove();
-      });
+      composer.dispatchEvent(new CustomEvent('q:composer-input', { bubbles: true, detail: { value: input.value, composer } }));
+    });
+    input.addEventListener('keydown', (event) => {
+      if (event.key === 'Enter' && !event.shiftKey && !event.isComposing && event.keyCode !== 229) {
+        event.preventDefault();
+        submitComposer(composer);
+      }
+    });
+    send?.addEventListener('click', () => submitComposer(composer));
+    composer.addEventListener('click', (event) => {
+      const remove = event.target.closest('.q-context-chip__remove, .q-attachment__remove, .q-composer__banner-close');
+      if (!remove) return;
+      remove.closest('.q-context-chip, .q-attachment, .q-composer__banner')?.remove();
     });
   }
 
+  function setupComposers(root = document) {
+    if (root.matches?.('[data-chat-composer]')) setupComposer(root);
+    $$('[data-chat-composer]', root).forEach(setupComposer);
+  }
+
   const QComposer = {
+    init: setupComposers,
     setValue(composer, value) {
       const input = composer.querySelector('[data-q-composer-input]');
       if (!input) return;
@@ -1013,12 +1037,11 @@
       composer.classList.toggle('is-running', !!running);
       const send = composer.querySelector('[data-q-composer-send]');
       if (send) {
-        send.disabled = false;
         send.classList.toggle('is-running', !!running);
         send.innerHTML = running
           ? '<span class="q-stop-square" aria-hidden="true"></span>'
           : qicon('arrow-up');
-        send.setAttribute('aria-label', running ? '停止生成' : '发送');
+        syncComposer(composer);
       }
       composer.dispatchEvent(new CustomEvent('q:composer-state', { bubbles: true }));
     },
@@ -1168,10 +1191,13 @@
       const win = handle.closest('.q-window');
       const sidebar = win?.querySelector('.q-sidebar');
       if (!win || !sidebar) return;
+      const style = getComputedStyle(win);
+      const minimum = parseFloat(style.getPropertyValue('--q-sidebar-min-width'));
+      const maximum = parseFloat(style.getPropertyValue('--q-sidebar-max-width'));
       let startX = 0;
       let startWidth = 0;
       const onMove = (event) => {
-        const width = clamp(startWidth + event.clientX - startX, 208, 420);
+        const width = clamp(startWidth + event.clientX - startX, minimum, maximum);
         sidebar.style.width = `${width}px`;
         win.style.setProperty('--q-sidebar-width', `${width}px`);
       };
@@ -1194,8 +1220,8 @@
         handle.addEventListener('pointercancel', onUp);
       });
       handle.addEventListener('dblclick', () => {
-        sidebar.style.width = '248px';
-        win.style.setProperty('--q-sidebar-width', '248px');
+        sidebar.style.removeProperty('width');
+        win.style.removeProperty('--q-sidebar-width');
       });
     });
 
@@ -1421,7 +1447,7 @@
           ls: '<span class="q-terminal__line--accent">dist/  node_modules/  src/</span>  <span class="q-terminal__line--dim">index.html  package.json  README.md</span>',
           pwd: '~/QoderDesign',
           'git status': '<span class="q-terminal__line--dim">On branch main</span>\nYour branch is up to date with \'origin/main\'.<br>nothing to commit, working tree clean',
-          'npm run build': '<span class="q-terminal__line--dim">&gt; qoder-design-kit@0.4.8 build<br>&gt; vite build</span><br><br><span class="q-terminal__line--ok">✓ 138 modules transformed.</span><br><span class="q-terminal__line--ok">✓ built in 1.42s</span>',
+          'npm run build': '<span class="q-terminal__line--dim">&gt; qoder-design-kit@1.0.0 build<br>&gt; vite build</span><br><br><span class="q-terminal__line--ok">✓ 138 modules transformed.</span><br><span class="q-terminal__line--ok">✓ built in 1.42s</span>',
           clear: ''
         };
         if (command === 'clear') {

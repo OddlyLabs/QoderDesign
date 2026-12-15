@@ -1,0 +1,934 @@
+{
+  "url": "https://qoder.com/zh",
+  "release": "0.0.354",
+  "sheets": [
+    {
+      "url": "https://g.alicdn.com/Qoder/qoder-web/0.0.354/_next/static/css/bff9c8b0784bf703.css",
+      "sha256": "82a21423bdd87494c893b8cbca12b4dbec0f971a20b217f89d4a5e76a868c314"
+    },
+    {
+      "url": "https://g.alicdn.com/Qoder/qoder-web/0.0.354/_next/static/css/481669f4e4dba0e1.css",
+      "sha256": "c3f214998285fb13ecfcb6190bf932b2e4c8663cc74386f3dd4ff65c5cdd5a45"
+    },
+    {
+      "url": "https://g.alicdn.com/Qoder/qoder-web/0.0.354/_next/static/css/2caa11a189a2acb8.css",
+      "sha256": "a1a0aa64cdd014a23f1de01fae566b0cba1c0aa9a459b12ad0411cae8b864458"
+    },
+    {
+      "url": "https://g.alicdn.com/Qoder/qoder-web/0.0.354/_next/static/css/a6f9561c94e2c5fc.css",
+      "sha256": "85259a5d02d927b61b6cb40b5ac968fa65c447e520e426b661373d0297378517"
+    },
+    {
+      "url": "https://g.alicdn.com/Qoder/qoder-web/0.0.354/_next/static/css/7dbe0d9cc94f7604.css",
+      "sha256": "c9083d865e29342ce6923850f1558822f63c1335d858e04145e07b6f5835cba9"
+    },
+    {
+      "url": "https://g.alicdn.com/Qoder/qoder-web/0.0.354/_next/static/css/711527de1c794867.css",
+      "sha256": "4edd3e2df4e26d2753962931e60f3d5e33bfb49ed1414c42da1b348f426cf42a"
+    },
+    {
+      "url": "https://g.alicdn.com/Qoder/qoder-web/0.0.354/_next/static/css/8c6efe2851c7e546.css",
+      "sha256": "8f041f4984adb3cabc7391aac3be97d45fed681e8d57f9b79e38d2f5aff02904"
+    },
+    {
+      "url": "https://g.alicdn.com/Qoder/qoder-web/0.0.354/_next/static/css/940a57be7aef6e30.css",
+      "sha256": "5cd81b357a67ad9b2d0ba326d4d4310cd3bde230ba2193ebd9589727ac9a4816"
+    },
+    {
+      "url": "https://g.alicdn.com/Qoder/qoder-web/0.0.354/_next/static/css/b9cdcdce1bc41622.css",
+      "sha256": "b5a232ed65a2bd945825b9a5cb09b8ca3e17fdb00f7fbcfeeb1d4cbc27dc0d72"
+    },
+    {
+      "url": "https://g.alicdn.com/Qoder/qoder-web/0.0.354/_next/static/css/201b13a3a195ddd9.css",
+      "sha256": "352a4fd4e9488fe072022d0eab5031b251ca9580217c70ca88aa47529702c253"
+    },
+    {
+      "url": "https://g.alicdn.com/Qoder/qoder-web/0.0.354/_next/static/css/1c1b59d863187482.css",
+      "sha256": "6b27e62cbea53aa1aeb5e63e66804c5bda011c84606c457fb7136e42b77cdbcb"
+    }
+  ],
+  "sources": {
+    "light.primary": {
+      "selector": "[data-theme=light]",
+      "property": "--ant-color-primary",
+      "sheet": 10
+    },
+    "light.primary-btn": {
+      "selector": "[data-theme=light]",
+      "property": "--ant-color-primary-btn",
+      "sheet": 10
+    },
+    "light.primary-btn-hover": {
+      "selector": "[data-theme=light]",
+      "property": "--ant-color-primary-btn-hover",
+      "sheet": 10
+    },
+    "light.primary-border": {
+      "selector": "[data-theme=light]",
+      "property": "--ant-color-primary-border",
+      "sheet": 10
+    },
+    "light.text": {
+      "selector": "[data-theme=light]",
+      "property": "--ant-color-text",
+      "sheet": 10
+    },
+    "light.text-base": {
+      "selector": "[data-theme=light]",
+      "property": "--ant-color-text-base",
+      "sheet": 10
+    },
+    "light.text-secondary": {
+      "selector": "[data-theme=light]",
+      "property": "--ant-color-text-secondary",
+      "sheet": 10
+    },
+    "light.text-tertiary": {
+      "selector": "[data-theme=light]",
+      "property": "--ant-color-text-tertiary",
+      "sheet": 10
+    },
+    "light.text-on-primary": {
+      "selector": "[data-theme=light]",
+      "property": "--ant-color-text-on-primary",
+      "sheet": 10
+    },
+    "light.border-secondary": {
+      "selector": "[data-theme=light]",
+      "property": "--ant-color-border-secondary",
+      "sheet": 10
+    },
+    "light.border-tertiary": {
+      "selector": "[data-theme=light]",
+      "property": "--ant-color-border-tertiary",
+      "sheet": 10
+    },
+    "light.border-quaternary": {
+      "selector": "[data-theme=light]",
+      "property": "--ant-color-border-quaternary",
+      "sheet": 10
+    },
+    "light.bg-layout": {
+      "selector": "[data-theme=light]",
+      "property": "--ant-color-bg-layout",
+      "sheet": 10
+    },
+    "light.bg-base": {
+      "selector": "[data-theme=light]",
+      "property": "--ant-color-bg-base",
+      "sheet": 10
+    },
+    "light.bg-elevated": {
+      "selector": "[data-theme=light]",
+      "property": "--ant-color-bg-elevated",
+      "sheet": 10
+    },
+    "light.fill-secondary": {
+      "selector": "[data-theme=light]",
+      "property": "--ant-color-fill-secondary",
+      "sheet": 10
+    },
+    "light.fill-tertiary": {
+      "selector": "[data-theme=light]",
+      "property": "--ant-color-fill-tertiary",
+      "sheet": 10
+    },
+    "light.forest": {
+      "selector": "[data-theme=light]",
+      "property": "--ant-color-forest",
+      "sheet": 10
+    },
+    "light.forest-bg": {
+      "selector": "[data-theme=light]",
+      "property": "--ant-color-forest-bg",
+      "sheet": 10
+    },
+    "dark.primary": {
+      "selector": ":root",
+      "property": "--ant-color-primary",
+      "sheet": 10
+    },
+    "dark.primary-btn": {
+      "selector": ":root",
+      "property": "--ant-color-primary-btn",
+      "sheet": 10
+    },
+    "dark.primary-btn-hover": {
+      "selector": ":root",
+      "property": "--ant-color-primary-btn-hover",
+      "sheet": 10
+    },
+    "dark.primary-border": {
+      "selector": ":root",
+      "property": "--ant-color-primary-border",
+      "sheet": 10
+    },
+    "dark.text": {
+      "selector": ":root",
+      "property": "--ant-color-text",
+      "sheet": 10
+    },
+    "dark.text-base": {
+      "selector": ":root",
+      "property": "--ant-color-text-base",
+      "sheet": 10
+    },
+    "dark.text-secondary": {
+      "selector": ":root",
+      "property": "--ant-color-text-secondary",
+      "sheet": 10
+    },
+    "dark.text-tertiary": {
+      "selector": ":root",
+      "property": "--ant-color-text-tertiary",
+      "sheet": 10
+    },
+    "dark.text-on-primary": {
+      "selector": ":root",
+      "property": "--ant-color-text-on-primary",
+      "sheet": 10
+    },
+    "dark.border-secondary": {
+      "selector": ":root",
+      "property": "--ant-color-border-secondary",
+      "sheet": 10
+    },
+    "dark.border-tertiary": {
+      "selector": ":root",
+      "property": "--ant-color-border-tertiary",
+      "sheet": 10
+    },
+    "dark.border-quaternary": {
+      "selector": ":root",
+      "property": "--ant-color-border-quaternary",
+      "sheet": 10
+    },
+    "dark.bg-layout": {
+      "selector": ":root",
+      "property": "--ant-color-bg-layout",
+      "sheet": 10
+    },
+    "dark.bg-base": {
+      "selector": ":root",
+      "property": "--ant-color-bg-base",
+      "sheet": 10
+    },
+    "dark.bg-elevated": {
+      "selector": ":root",
+      "property": "--ant-color-bg-elevated",
+      "sheet": 10
+    },
+    "dark.fill-secondary": {
+      "selector": ":root",
+      "property": "--ant-color-fill-secondary",
+      "sheet": 10
+    },
+    "dark.fill-tertiary": {
+      "selector": ":root",
+      "property": "--ant-color-fill-tertiary",
+      "sheet": 10
+    },
+    "dark.forest": {
+      "selector": ":root",
+      "property": "--ant-color-forest",
+      "sheet": 10
+    },
+    "dark.forest-bg": {
+      "selector": ":root",
+      "property": "--ant-color-forest-bg",
+      "sheet": 10
+    },
+    "product.light.bg-base": {
+      "selector": ".NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-bg-base",
+      "sheet": 4
+    },
+    "product.light.bg-container": {
+      "selector": ".NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-bg-container",
+      "sheet": 4
+    },
+    "product.light.bg-elevated": {
+      "selector": ".NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-bg-elevated",
+      "sheet": 4
+    },
+    "product.light.bg-spotlight": {
+      "selector": ".NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-bg-spotlight",
+      "sheet": 4
+    },
+    "product.light.bg-highlight": {
+      "selector": ".NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-bg-highlight",
+      "sheet": 4
+    },
+    "product.light.text": {
+      "selector": ".NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-text",
+      "sheet": 4
+    },
+    "product.light.text-secondary": {
+      "selector": ".NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-text-secondary",
+      "sheet": 4
+    },
+    "product.light.text-tertiary": {
+      "selector": ".NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-text-tertiary",
+      "sheet": 4
+    },
+    "product.light.text-quaternary": {
+      "selector": ".NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-text-quaternary",
+      "sheet": 4
+    },
+    "product.light.text-on-primary": {
+      "selector": ".NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-text-on-primary",
+      "sheet": 4
+    },
+    "product.light.border-secondary": {
+      "selector": ".NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-border-secondary",
+      "sheet": 4
+    },
+    "product.light.border-tertiary": {
+      "selector": ".NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-border-tertiary",
+      "sheet": 4
+    },
+    "product.light.border-quaternary": {
+      "selector": ".NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-border-quaternary",
+      "sheet": 4
+    },
+    "product.light.primary": {
+      "selector": ".NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-primary",
+      "sheet": 4
+    },
+    "product.light.primary-hover": {
+      "selector": ".NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-primary-hover",
+      "sheet": 4
+    },
+    "product.light.primary-border": {
+      "selector": ".NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-primary-border",
+      "sheet": 4
+    },
+    "product.light.fill-secondary": {
+      "selector": ".NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-fill-secondary",
+      "sheet": 4
+    },
+    "product.light.fill-tertiary": {
+      "selector": ".NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-fill-tertiary",
+      "sheet": 4
+    },
+    "product.light.fill-quaternary": {
+      "selector": ".NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-fill-quaternary",
+      "sheet": 4
+    },
+    "product.light.success": {
+      "selector": ".NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-success",
+      "sheet": 4
+    },
+    "product.light.success-bg": {
+      "selector": ".NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-success-bg",
+      "sheet": 4
+    },
+    "product.light.success-border": {
+      "selector": ".NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-success-border",
+      "sheet": 4
+    },
+    "product.light.success-border-hover": {
+      "selector": ".NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-success-border-hover",
+      "sheet": 4
+    },
+    "product.light.success-hover": {
+      "selector": ".NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-success-hover",
+      "sheet": 4
+    },
+    "product.light.shell": {
+      "selector": ".NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--nq-window-tint",
+      "sheet": 4
+    },
+    "product.light.content": {
+      "selector": ".NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--loop-chrome-content-bg",
+      "sheet": 4
+    },
+    "product.light.chrome-shell": {
+      "selector": ".NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--loop-chrome-shell-bg",
+      "sheet": 4
+    },
+    "product.light.highlight-lg": {
+      "selector": ".NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-highlight-lg",
+      "sheet": 4
+    },
+    "product.light.highlight-md": {
+      "selector": ".NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-highlight-md",
+      "sheet": 4
+    },
+    "product.light.highlight-xs": {
+      "selector": ".NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-highlight-xs",
+      "sheet": 4
+    },
+    "product.light.sidebar-active": {
+      "selector": ".NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--loop-sidebar-active-bg",
+      "sheet": 4
+    },
+    "product.light.sidebar-hover": {
+      "selector": ".NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--loop-sidebar-hover-bg",
+      "sheet": 4
+    },
+    "product.light.device-active": {
+      "selector": ".NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--loop-sidebar-switcher-active-bg",
+      "sheet": 4
+    },
+    "product.dark.bg-base": {
+      "selector": "[data-theme=dark] .NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-bg-base",
+      "sheet": 4
+    },
+    "product.dark.bg-container": {
+      "selector": "[data-theme=dark] .NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-bg-container",
+      "sheet": 4
+    },
+    "product.dark.bg-elevated": {
+      "selector": "[data-theme=dark] .NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-bg-elevated",
+      "sheet": 4
+    },
+    "product.dark.bg-spotlight": {
+      "selector": "[data-theme=dark] .NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-bg-spotlight",
+      "sheet": 4
+    },
+    "product.dark.bg-highlight": {
+      "selector": "[data-theme=dark] .NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-bg-highlight",
+      "sheet": 4
+    },
+    "product.dark.text": {
+      "selector": "[data-theme=dark] .NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-text",
+      "sheet": 4
+    },
+    "product.dark.text-secondary": {
+      "selector": "[data-theme=dark] .NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-text-secondary",
+      "sheet": 4
+    },
+    "product.dark.text-tertiary": {
+      "selector": "[data-theme=dark] .NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-text-tertiary",
+      "sheet": 4
+    },
+    "product.dark.text-quaternary": {
+      "selector": "[data-theme=dark] .NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-text-quaternary",
+      "sheet": 4
+    },
+    "product.dark.text-on-primary": {
+      "selector": "[data-theme=dark] .NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-text-on-primary",
+      "sheet": 4
+    },
+    "product.dark.border-secondary": {
+      "selector": "[data-theme=dark] .NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-border-secondary",
+      "sheet": 4
+    },
+    "product.dark.border-tertiary": {
+      "selector": "[data-theme=dark] .NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-border-tertiary",
+      "sheet": 4
+    },
+    "product.dark.border-quaternary": {
+      "selector": "[data-theme=dark] .NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-border-quaternary",
+      "sheet": 4
+    },
+    "product.dark.primary": {
+      "selector": "[data-theme=dark] .NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-primary",
+      "sheet": 4
+    },
+    "product.dark.primary-hover": {
+      "selector": "[data-theme=dark] .NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-primary-hover",
+      "sheet": 4
+    },
+    "product.dark.primary-border": {
+      "selector": "[data-theme=dark] .NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-primary-border",
+      "sheet": 4
+    },
+    "product.dark.fill-secondary": {
+      "selector": "[data-theme=dark] .NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-fill-secondary",
+      "sheet": 4
+    },
+    "product.dark.fill-tertiary": {
+      "selector": "[data-theme=dark] .NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-fill-tertiary",
+      "sheet": 4
+    },
+    "product.dark.fill-quaternary": {
+      "selector": "[data-theme=dark] .NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-fill-quaternary",
+      "sheet": 4
+    },
+    "product.dark.success": {
+      "selector": "[data-theme=dark] .NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-success",
+      "sheet": 4
+    },
+    "product.dark.success-bg": {
+      "selector": "[data-theme=dark] .NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-success-bg",
+      "sheet": 4
+    },
+    "product.dark.success-border": {
+      "selector": "[data-theme=dark] .NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-success-border",
+      "sheet": 4
+    },
+    "product.dark.success-border-hover": {
+      "selector": "[data-theme=dark] .NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-success-border-hover",
+      "sheet": 4
+    },
+    "product.dark.success-hover": {
+      "selector": "[data-theme=dark] .NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-success-hover",
+      "sheet": 4
+    },
+    "product.dark.shell": {
+      "selector": "[data-theme=dark] .NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--nq-window-tint",
+      "sheet": 4
+    },
+    "product.dark.content": {
+      "selector": "[data-theme=dark] .NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--loop-chrome-content-bg",
+      "sheet": 4
+    },
+    "product.dark.chrome-shell": {
+      "selector": "[data-theme=dark] .NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--loop-chrome-shell-bg",
+      "sheet": 4
+    },
+    "product.dark.highlight-lg": {
+      "selector": "[data-theme=dark] .NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-highlight-lg",
+      "sheet": 4
+    },
+    "product.dark.highlight-md": {
+      "selector": "[data-theme=dark] .NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-highlight-md",
+      "sheet": 4
+    },
+    "product.dark.highlight-xs": {
+      "selector": "[data-theme=dark] .NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--color-highlight-xs",
+      "sheet": 4
+    },
+    "product.dark.sidebar-active": {
+      "selector": "[data-theme=dark] .NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--loop-sidebar-active-bg",
+      "sheet": 4
+    },
+    "product.dark.sidebar-hover": {
+      "selector": "[data-theme=dark] .NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--loop-sidebar-hover-bg",
+      "sheet": 4
+    },
+    "product.dark.device-active": {
+      "selector": "[data-theme=dark] .NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--loop-sidebar-switcher-active-bg",
+      "sheet": 4
+    },
+    "chrome-blur": {
+      "selector": ".NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--loop-chrome-blur",
+      "sheet": 4
+    },
+    "nav-padding": {
+      "selector": ".FullHeader_fullHeader__ihlLC",
+      "property": "padding",
+      "sheet": 9
+    },
+    "logo-height": {
+      "selector": ".Logo_logoImage__VLXzX",
+      "property": "height",
+      "sheet": 9
+    },
+    "hero-gap": {
+      "selector": ".HeroSection_heroHeader__05VmK",
+      "property": "column-gap",
+      "sheet": 0
+    },
+    "metric-height": {
+      "selector": ".HeroMetricCarousel_metricSlotLoading__JnLvh",
+      "property": "min-height",
+      "sheet": 0
+    },
+    "metric-bottom": {
+      "selector": ".HeroSection_heroMetric__IlKRU",
+      "property": "margin-bottom",
+      "sheet": 0
+    },
+    "dock-button": {
+      "selector": ".new-qoder-dock_surface__r89kW",
+      "property": "--dock-button-size",
+      "sheet": 5
+    },
+    "dock-spacing": {
+      "selector": ".new-qoder-dock_surface__r89kW",
+      "property": "--dock-spacing",
+      "sheet": 5
+    },
+    "activity-padding": {
+      "selector": ".NewQoderLiveDemo_nq-activity-card__OgJMo",
+      "property": "padding",
+      "sheet": 4
+    },
+    "activity-radius": {
+      "selector": ".NewQoderLiveDemo_nq-activity-cell__wk4vS",
+      "property": "border-radius",
+      "sheet": 4
+    },
+    "nav-height": {
+      "selector": ".FullHeader_fullHeader__ihlLC",
+      "property": "height",
+      "sheet": 9
+    },
+    "nav-gap": {
+      "selector": ".HeaderNav_headerNav__3vIYb",
+      "property": "gap",
+      "sheet": 9
+    },
+    "hero-width": {
+      "selector": ".HeroSection_container__vJ9_W",
+      "property": "max-width",
+      "sheet": 0
+    },
+    "hero-padding": {
+      "selector": ".HeroSection_container__vJ9_W",
+      "property": "padding",
+      "sheet": 0
+    },
+    "hero-size": {
+      "selector": ".HeroSection_heroTitle___r9nC",
+      "property": "font-size",
+      "sheet": 0
+    },
+    "hero-leading": {
+      "selector": ".HeroSection_heroTitle___r9nC",
+      "property": "line-height",
+      "sheet": 0
+    },
+    "hero-weight": {
+      "selector": ".HeroSection_heroTitle___r9nC",
+      "property": "font-weight",
+      "sheet": 0
+    },
+    "copy-width": {
+      "selector": ".HeroSection_heroDescription__SVnMV",
+      "property": "max-width",
+      "sheet": 0
+    },
+    "copy-size": {
+      "selector": ".HeroSection_heroDescription__SVnMV",
+      "property": "font-size",
+      "sheet": 0
+    },
+    "copy-leading": {
+      "selector": ".HeroSection_heroDescription__SVnMV",
+      "property": "line-height",
+      "sheet": 0
+    },
+    "actions-gap": {
+      "selector": ".HeroSection_heroActions__nP_Fh",
+      "property": "gap",
+      "sheet": 0
+    },
+    "actions-top": {
+      "selector": ".HeroSection_heroActions__nP_Fh",
+      "property": "margin-top",
+      "sheet": 0
+    },
+    "button-height": {
+      "selector": ".Button_medium__ZAFXW",
+      "property": "height",
+      "sheet": 1
+    },
+    "button-padding": {
+      "selector": ".Button_medium__ZAFXW",
+      "property": "padding",
+      "sheet": 1
+    },
+    "button-radius": {
+      "selector": ".Button_round__RSZuj",
+      "property": "border-radius",
+      "sheet": 1
+    },
+    "stage-height": {
+      "selector": ".HeroMotionEmbed_qoder-hero-motion-embed__rK3UC",
+      "property": "height",
+      "sheet": 0
+    },
+    "stage-width": {
+      "selector": ".HeroMotionEmbed_qoder-hero-motion-stage__0cZfS",
+      "property": "width",
+      "sheet": 0
+    },
+    "frame-width": {
+      "selector": ".NewQoderLanding_productFrame__4Nuo1",
+      "property": "width",
+      "sheet": 7
+    },
+    "frame-height": {
+      "selector": ".NewQoderLanding_productFrame__4Nuo1",
+      "property": "height",
+      "sheet": 7
+    },
+    "canvas-width": {
+      "selector": ".NewQoderLanding_productCanvas__OFfwH",
+      "property": "width",
+      "sheet": 7
+    },
+    "canvas-height": {
+      "selector": ".NewQoderLanding_productCanvas__OFfwH",
+      "property": "height",
+      "sheet": 7
+    },
+    "dock-width": {
+      "selector": ".NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--nq-dock-width",
+      "sheet": 4
+    },
+    "dock-gap": {
+      "selector": ".NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--nq-dock-gap",
+      "sheet": 4
+    },
+    "sidebar-width": {
+      "selector": ".NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--nq-sidebar-width",
+      "sheet": 4
+    },
+    "column-width": {
+      "selector": ".NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--nq-content-width",
+      "sheet": 4
+    },
+    "window-radius": {
+      "selector": ".NewQoderLiveDemo_new-qoder-demo-viewport__FLi4r",
+      "property": "--nq-macos-corner-radius",
+      "sheet": 4
+    },
+    "header-height": {
+      "selector": ".new-qoder-header_chrome__CNvSo",
+      "property": "height",
+      "sheet": 4
+    },
+    "row-height": {
+      "selector": ".new-qoder-sidebar_row__ftmiD",
+      "property": "height",
+      "sheet": 5
+    },
+    "device-size": {
+      "selector": ".new-qoder-sidebar_device__PhGDY",
+      "property": "width",
+      "sheet": 5
+    },
+    "greeting-width": {
+      "selector": ".NewQoderLiveDemo_nq-forest-doodle-wrap__2PduI",
+      "property": "width",
+      "sheet": 4
+    },
+    "greeting-height": {
+      "selector": ".NewQoderLiveDemo_nq-forest-doodle-wrap__2PduI",
+      "property": "height",
+      "sheet": 4
+    },
+    "activity-height": {
+      "selector": ".NewQoderLiveDemo_nq-activity-card__OgJMo",
+      "property": "height",
+      "sheet": 4
+    },
+    "activity-top": {
+      "selector": ".NewQoderLiveDemo_nq-activity-card__OgJMo",
+      "property": "margin-top",
+      "sheet": 4
+    },
+    "activity-width": {
+      "selector": ".NewQoderLiveDemo_nq-activity-surface__b3gNt",
+      "property": "width",
+      "sheet": 4
+    },
+    "cell-gap": {
+      "selector": ".NewQoderLiveDemo_nq-activity-grid__wsIfW",
+      "property": "gap",
+      "sheet": 4
+    },
+    "composer-height": {
+      "selector": ".NewQoderLiveDemo_nq-composer__EkC58",
+      "property": "height",
+      "sheet": 4
+    },
+    "composer-radius": {
+      "selector": ".NewQoderLiveDemo_nq-composer__EkC58",
+      "property": "border-radius",
+      "sheet": 4
+    },
+    "toolbar-height": {
+      "selector": ".NewQoderLiveDemo_nq-composer-toolbar__hs33I",
+      "property": "height",
+      "sheet": 4
+    },
+    "send-size": {
+      "selector": ".NewQoderLiveDemo_nq-send-button__p_TiG",
+      "property": "width",
+      "sheet": 4
+    },
+    "canvas-transform": {
+      "selector": ".NewQoderLanding_productCanvas__OFfwH",
+      "property": "transform",
+      "sheet": 7
+    },
+    "columns": {
+      "selector": ".NewQoderLiveDemo_nq-activity-grid__wsIfW",
+      "property": "grid-template-columns",
+      "sheet": 4
+    },
+    "rows": {
+      "selector": ".NewQoderLiveDemo_nq-activity-grid__wsIfW",
+      "property": "grid-template-rows",
+      "sheet": 4
+    },
+    "dash-motion": {
+      "selector": ".HeroMotionEmbed_qoder-hero-motion-dashes__Z_OEo path",
+      "property": "animation",
+      "sheet": 0
+    },
+    "focus-motion": {
+      "selector": ".HeroMotionEmbed_focusBreathe__6ftbB",
+      "property": "animation",
+      "sheet": 0
+    }
+  },
+  "assets": {
+    "dock-0.svg": {
+      "url": "https://qoder.com/zh",
+      "sha256": "ea932cc7134cb2fa8494d6fbd2f16c0bc4b7b89989db5c6c714182c2297d6a48",
+      "field": "新的任务"
+    },
+    "dock-1.svg": {
+      "url": "https://qoder.com/zh",
+      "sha256": "77f924a27aebe75212f6663822234f692940c4b14fc0cac295290099c570f913",
+      "field": "首页"
+    },
+    "dock-2.svg": {
+      "url": "https://qoder.com/zh",
+      "sha256": "a21a8f7d2ea8a951a6b9893a48bc71c8ab27a1356efd8f8ef973bf2472b8cf58",
+      "field": "Bot"
+    },
+    "dock-3.svg": {
+      "url": "https://qoder.com/zh",
+      "sha256": "01cbc1055b5e0f225b8c6388fdec1ecf69e6cd0be5485ef898308323bb576363",
+      "field": "讨论"
+    },
+    "dock-4.svg": {
+      "url": "https://qoder.com/zh",
+      "sha256": "0a3aa71d79953c227a51f69b823c84118320ca4e177a11475175cf79a15e4652",
+      "field": "项目"
+    },
+    "dock-5.svg": {
+      "url": "https://qoder.com/zh",
+      "sha256": "6894ab731132d8095a9e83c0a24e55f28b877743a03bfafb5380f21bd001785f",
+      "field": "需要你"
+    },
+    "dock-6.svg": {
+      "url": "https://qoder.com/zh",
+      "sha256": "d5399cfde6ca6cd5492239e52f811e798e8e3a26517a701babec7f25006206f1",
+      "field": "扩展"
+    },
+    "dock-7.svg": {
+      "url": "https://qoder.com/zh",
+      "sha256": "111f4bffa37d46a6ec9ee77d868808000207309928aafb108a0bcb1a4400f67a",
+      "field": "更多"
+    },
+    "device-0.svg": {
+      "url": "https://qoder.com/zh",
+      "sha256": "9caa174b65911a30e00b455906de5a6f7fbedbbb36ebf358dccad7a97f51b2dd",
+      "field": "本机"
+    },
+    "device-1.svg": {
+      "url": "https://qoder.com/zh",
+      "sha256": "3d850657bc4e7a9123a4ae2415b624560abb7165132fa527f868aad9e748baa6",
+      "field": "云端"
+    },
+    "device-2.svg": {
+      "url": "https://qoder.com/zh",
+      "sha256": "c05ca8842153f6b009e10922469c0cf07486c436bad8e39c38f14cfb1ee26614",
+      "field": "Mac mini"
+    },
+    "device-3.svg": {
+      "url": "https://qoder.com/zh",
+      "sha256": "958b8022111aeccc6e9c8cddc8bea91c3a87f957d4d8417b846ec9a141f7809c",
+      "field": "Windows PC"
+    },
+    "apple-gray.webp": {
+      "url": "https://img.alicdn.com/imgextra/i1/O1CN019LvOkGLM6nC0L9Dk_!!6000000002161-49-tps-168-168.webp",
+      "sha256": "355924d32f704dbcdf907706eaf2b9e508f4266d0d04cbe5268d988163f053b1"
+    },
+    "apple-color.webp": {
+      "url": "https://img.alicdn.com/imgextra/i2/O1CN01cZKvdiGry6D0L9Dk_!!6000000002406-49-tps-168-168.webp",
+      "sha256": "443ace211af41f20db460633f630e4c129c41537c44e0d5bae4bcd8a27fc659e"
+    },
+    "apple-stamp.webp": {
+      "url": "https://img.alicdn.com/imgextra/i3/O1CN019JTuTJmoJDG0JdYu_!!6000000000436-49-tps-156-156.webp",
+      "sha256": "2db85bc18845e37b7e73b47a617ddd98cde0a0f8891e048f423f7fe0357ffcea"
+    },
+    "logo-dark.png": {
+      "url": "https://img.alicdn.com/imgextra/i1/O1CN010vyJYe95doH2V5OS_!!6000000001987-2-tps-1232-344.png",
+      "sha256": "6f7a1a35ccb823118495a37f3939a9029c6268eb34233610379fcf85167be896"
+    },
+    "logo-light.png": {
+      "url": "https://img.alicdn.com/imgextra/i2/O1CN01ujLij0k3MQH2V5OS_!!6000000000850-2-tps-1232-344.png",
+      "sha256": "3a4b34db34cecef7f91f6e77614afa656e3f561e40a5750abc3e31bf3f6638b3"
+    },
+    "paths.svg": {
+      "url": "https://qoder.com/zh",
+      "sha256": "10e268870a21f1d09b9138c36ca9a825b7a44dc28ae9b714cfc6e0ab7f4292a9",
+      "field": "--hero-motion-paths-base-url + inline dash paths"
+    }
+  },
+  "font": {
+    "url": "https://g.alicdn.com/qoder/qodercn-web/0.0.181/InstrumentSans.woff2",
+    "file": "assets/fonts/web/InstrumentSans.woff2",
+    "sha256": "aa72922aafcc0dc18f36ec1d805b0212057dabe8b9d5b8b57f67035aea1b826d"
+  }
+}
